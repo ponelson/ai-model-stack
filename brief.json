@@ -1,397 +1,418 @@
 {
-  "headline": "85 stories across 23 layers \u2014 Foundation Model Providers most active",
+  "headline": "218 stories across 30 layers \u2014 Critical Minerals & Raw Materials most active",
   "lede": "Daily roundup of news across the AI infrastructure stack. Stories are grouped by layer, ordered by volume, with near-duplicate headlines collapsed. Click any item to read the source.",
   "sections": [
     {
-      "title": "Foundation Model Providers",
-      "analysis": "8 stories in the last 24 hours. Most active: Anthropic (4), OpenAI (2), Z.ai / Zhipu (GLM, open weights).",
+      "title": "Critical Minerals & Raw Materials",
+      "analysis": "25 stories in the last 24 hours. Most active: Linde (4), BHP (3), MP Materials (3).",
       "stories": [
         {
-          "company": "Anthropic",
-          "title": "Claude users\u2019 biggest request is AI safety",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
-          "source": "TechCrunch",
-          "published": "2026-12-13T19:33:17+00:00"
+          "company": "Lynas Rare Earths",
+          "title": "ChartWatch ASX Scans: Lynas Rare Earths, Cochlear, Champion Iron, Endeavour Group, Fortescue, Sonic Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUE3ekhaWjhodnltdFFCZjRxcTB3aTRZcWR2RzV5LVlQSEJIT2pYRnV6bmNQUGVhZ3AxVGs5Y0R4cTR4akZqZHJzUzhUajBsY0lSLU5SRGlHRjBEU0w0VGVxM2VVM2I4ay1EOWFySHdQVmdNU2I0aXNkMGVwSUZUby1lUXNNTzhic3hHdTFCaDNoanA0TnZEZFR0R203bk01QVlDSGZsemV5QTFNZzF4U3VjVUVfd0JHOXVpUW1IUmNaNjJiUVRHalBrVkFqb3U3ZFdqX0VlYw?oc=5",
+          "source": "Market Index",
+          "published": "2026-12-14T22:18:45+00:00"
         },
         {
-          "company": "Anthropic",
-          "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+          "company": "BHP",
+          "title": "1,120 BHP Crate Engine! A Supercharged 427 LSX V8 - Silodrome",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBROVUwZnE3d3h2Q3FRNExfMWlHbGxYSFRTYmtnOXpMcXFrTlFYeVY2RXl3YzNhMDhJOUVKLXpGTExkZE9RZG9zNS1femY0Z205WlVza3d0dVlPR2pGVlZNSlY2NHZadUcyUk5N?oc=5",
+          "source": "Silodrome - Gasoline Culture",
+          "published": "2026-12-14T21:42:34+00:00"
+        },
+        {
+          "company": "Air Products",
+          "title": "Air Products Approves FY2027 Pay for Incoming CFO Hussa",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWhnVTU4bzNMWnNlQ1VlY3BSRE1zV180QkItNVNYa0NXR1JMOThPVnBoT0tSZVFYT2FHTUlKNzlHYmwzcEhicDluWHBZcGdQMkVBd3NEcU0ydTM1aFJKOXVRdWxDaWF2eEZ3eDJKUXgyRXVaa0VzZ19VUkNrNHc5eUt0eGkyUjFqVVBPMWFfeHplQVJUNjlveGlKc20yZm5CTWlsbHZDdGJ1SzJQWTh3ei0xaUQzUWdjUlpjak5YYw?oc=5",
+          "source": "StockTitan",
+          "published": "2026-12-14T21:16:17+00:00"
+        },
+        {
+          "company": "Linde",
+          "title": "The Ronald and Maxine Linde Institute of Economic and Management Sciences Turns 15",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmZ1OFM4Tk9qUk9tdzA5dzdVV0VSc3hucV9ZelcyLVNGMTE2MU0wVWlPN2RhYlJZMXNaeTRJSjN0WWhKdENqSUlCRmRobjVLQ2E1MWg0a2k1YkFubjhjMEdtdV9OYjIyQ3dSdVI0OUpiMDdZRDVUQU9hSm1weVBhbEI2bTE2NmtJX29UZV9WazdNNF83bDFMa1RXQ3AxX29HMDB1T0RybVNFSW85LVhIVElXVFdnWUZy?oc=5",
+          "source": "Caltech",
+          "published": "2026-12-14T20:47:24+00:00"
+        },
+        {
+          "company": "BHP",
+          "title": "BHP leverages a copper-AI feedback loop",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT25TWEpXbnJydWxLd3ljVmMwdm51TWZNMGhyV3dEbTVITnZxN3hjbjB6NWxyN295ZEkyN2l3eXREUXZPaHVVMEthME1xcW41clV0Z1FYODNkeTZ2STlsbUNpSGVlN1BLMnh4WWFaTHlVZWlac2xsMTlTWV9HdlEtU1JIX245N00yQUlIN3FaSlBuRFY3WWUxSlphaEZhMXROMzFudkstVndRZWxi?oc=5",
+          "source": "Metal Tech News",
+          "published": "2026-12-14T20:15:53+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Power & Energy",
+      "analysis": "22 stories in the last 24 hours. Most active: Rolls-Royce (4), Vistra (3), Siemens Energy (3).",
+      "stories": [
+        {
+          "company": "Talen Energy",
+          "title": "Wrapped Talen Energy Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xcHhUcWRvTW1oSUhieDBoOTlJSHNqcE81ZkNOQl9RbWdjWm50TXFzSDNFbDNaQXdqNVBkNGZWbXpvMGJsbDg3cTBiTUtGQ1cybUZfa29JbmhkQ0ExdkVINk9FZDgybmE3Sm1BQlJGR2hpbnNLeEZ4OGxKSQ?oc=5",
+          "source": "CryptoRank",
+          "published": "2026-12-14T23:15:43+00:00"
+        },
+        {
+          "company": "Brookfield Renewable",
+          "title": "3 High-Yield Energy Stocks to Buy and Hold Forever",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2d0RUNFc2VXV2IzNmlxd3JucWVueEx6ZTJLVzJJczFPcnRDSUVhNHJNUzl1aDZZVW12WUZMUTQzSWtMZThfQWxtUmdzM1hKWi1OR29GNDcwQWdLU18xNFVBb0c0ak9UV0dpMHE4RTI4WERna093RmQ0WGRfZnNxZWlkdC1UN2EwZWF4cUZ3d1UwY3Y1YUwzMzF1eXM4OWlINXBQM2JZcjlUQmd2WE1oVUkyTldEZDlQc0tHOFhqZXpXWk44aDJXSjdYeWJNbWxYTWc?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-14T22:56:06+00:00"
+        },
+        {
+          "company": "Vistra",
+          "title": "Vistra Corp. stock outperforms competitors on strong trading day",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR2VjczhhZUJNRWdwZmk1WWVrOVRPS0dsYmluYkVtbDJqSG94T0Y0NHQ4dDdmX29jemRzT0l4eHZqYV9yc1RmRGVuWGY0ZmJZTzFfa2Q2eXBKVzl4WmtRbnc1WGZBSmFqV09UQ08wMzdHV1lkREZwN0pSdlVCc2RvQkg4ZzJxMVJCYzRrbHh4aXh1YWdLMGVCSnJjRG1ITHkzNkZZN0N4Y1BtZ0xkcnQ0TGJsQm1OTmJUSVB3TDdDYkp3aHZzZDJ3T3Fob0p0RTBFZ3BFTUxRc0M?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-14T21:53:00+00:00"
+        },
+        {
+          "company": "Brookfield Renewable",
+          "title": "The Wind Farms, Solar Fields and Dams Behind the Grid: $90,000 Across These 3 Clean Power Stocks Pays More Than $4,100 a Year",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU1lzajBBeHg2c3E1dzR1U1Zwd3ZXanZMOFh3Yl9OLW14alNVWE9tSnFxLXJWYnhIcEtwUG1LVDcyVjFMM013aUxwYXNZalFUYVFOV1VCRHpkVUJ4RkRHcWhGVTBCTm1OWjZtWmxQcFlfRUhOSGRPakZ4SVBBVjdrYTBNZUJRdktIamt0dzRtV1RuNVlsa2l6U0l5aVVHQTBacGplLTgwTmlHTWx4TGU2UUprbTZXaXhvODZJSHJIOW9XWEJ4cE1EbldMcUtDcDlzVk1oYUZURWNKemZHenpRZTNyV3F5SXJWY1RkdUR3TTBfRWd4Qnc?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-14T20:33:00+00:00"
+        },
+        {
+          "company": "Siemens Energy",
+          "title": "Siemens Energy AG : Receives a Sell rating from Barclays",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYWs2ZU5jRWluRjNXVEFyLXpGbGFJRnlmSmZvOWtHOG5oQmRPMFVCM0RjQmlFUGtfVFk5Q2tjX1psV1d1YjFnWEVLZXJfQkpCc2VjNWNpS25pemxaYjZBTEx6dnJlS3c3UWIyNDFvR2lEU2dXcFdlTjh5aE1rU3dwUFpSWHkyQ3FQZ0V3TmRTeG1aQXp4UUhuQmNVbG9IbDMxNUE4Mkw4NmdGU1E?oc=5",
+          "source": "www.marketscreener.com",
+          "published": "2026-12-14T19:49:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Datacenter Builders & Operators",
+      "analysis": "16 stories in the last 24 hours. Most active: Switch (4), Equinix (3), Applied Digital (3).",
+      "stories": [
+        {
+          "company": "Equinix",
+          "title": "Equinix Issues $750 Million of 6.3% Senior Notes Due 2034",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNkRnS1dsTzNIOWFYWkxTVFpPaTFOUTdKcVpsRHljUmktbW5wTWdaSjh3bFd5TXdJa1JPbXp6S2pFRnZ1N0h2aW9WVThkblRoejh4NmhKTDRNNEVieWFveXhPSWlOdUZaWEkxeVV3TExKd2R4T1plbVF4LUN1ZEdSUHd2Z1NCWnNxQ2drdzZONjVpcmRpalpGZksxZVkwVDRkM0w0N0dneHFzb2xRMHpuazNwT0JjRFNN?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-14T21:23:08+00:00"
+        },
+        {
+          "company": "Applied Digital",
+          "title": "Applied Digital Stock Drops Amid AI Funding Worries and Delays",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjlKUVVMUDh1Nm9rNy1qUDJyOVRhZmVtX3g1WkVpZWQ2U3llcUZJdllVM0owaUlkVng0SEZsSi1hRWU2VnBkbEhmZmVXOVJFdTMwektpZHJ0M1RSSkl0TEdQdy11UllDbEdDeVliWEY4S05EQ0pfWjByNU5aRFlLNXFVLXVkY2tDTi13UmtGV2JEc3JuMlhXVTNVSjBEY0o1RUlSYXdpSlkzZUFsbk1EdWJWamZ6YVVXbWlMdU1Ma00?oc=5",
+          "source": "Benzinga",
+          "published": "2026-12-14T19:18:07+00:00"
+        },
+        {
+          "company": "Switch",
+          "title": "New eShop guidelines surface, Nintendo to block release of copycat games and more on Switch 1 and 2",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZVFqQnQ4MHYwYWJfeld2YlNITXBqYV9ibDQ5QldaaTJUNmhvTldmZmtqYUVSSzlRNkpMcWJwMlkxWGpfZGdMai1jZjFQdnBGcFl4Zzg0Z083d1FnSU8zMnc0czR5elpqYTZ3OG92dFp5ZW9hQnpTZEpXT3RRQjU5Wkc2a2pnWVAzaTBSWXpET1FQY0E0NVFKbUxsd0JlXzIzYjlzWWdtSkRuRlBjeDhBN2tscUM5OWFHLWlDNHBrQkxJeFNQQWZlSTRB?oc=5",
+          "source": "Nintendo Everything",
+          "published": "2026-12-14T16:43:37+00:00"
+        },
+        {
+          "company": "Switch",
+          "title": "The New Space Race Is Over Who Can Switch Off Satellite Internet",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUtIbGtvemRCd183LXJ5U2NuY3R1YnY2WDdRTTlsU1dkZTFKSjIwYk9tUW9kMEl5ZE14c3ctd1VRQUtoNFlaYl9OYmZqT1AxVlZxOU9mT09xSnZKdlFSNm9kaThYekx3UXU1S2ZXQnNwQ3FnTEFGWmxOMi1ycVFYcmczQlZ5cmlVOGVreUZTaGdyUmU4eWh4dTFZZUkwT1o4NG53?oc=5",
+          "source": "Lawfare",
+          "published": "2026-12-14T15:32:23+00:00"
+        },
+        {
+          "company": "Applied Digital",
+          "title": "Why Battered Data-Center Stocks Like Applied Digital Could Be a Bargain",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0ZITUo4WVg2VTZWTXlnMFBuSGM2NXpjZF9GcjdwVGxCM1RyWnZSZVo5akVleGY2ZjN1ODV6d2l5WlFFLXFqVVR2MjFrMVFLTVpZOTVua1RibVNsUmp2UGo5MmZtT3JISkV5UkF3eHhJMkNXR2FyRU1rb1UxczN3VlBCcmJHLWhrcUluVXM4d3oxbjBXdi1yNWtiNklnclY3?oc=5",
+          "source": "Barron's",
+          "published": "2026-12-14T15:29:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Networking & Interconnect",
+      "analysis": "15 stories in the last 24 hours. Most active: Broadcom (4), Arista Networks (3), Marvell (2).",
+      "stories": [
+        {
+          "company": "Marvell",
+          "title": "Why Marvell Stock Is Gaining",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2o4RTRlbW4zMGFudzJpUTZxY21mOXlVbEJDaXFYcjAyaGllLTdDUUZrLUUxeTQ2eV9QTFp4RVFEM2xZT2d6RHNnUlFENlBXQXRycUFKUll2NjF4WkdURENUWktQVGgtU1RJWDZqSzJiMGFXbVBPa2U0NlpmY1NScEFnaVpGc1BqSEdPTHhXUTFQbHdt?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-14T18:35:01+00:00"
+        },
+        {
+          "company": "Broadcom",
+          "title": "Broadcom Stock: BofA Names AVGO a Top Semiconductor Pick for 2027 \u2014 Here\u2019s Why",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmpJcEZIbllFVkNSQlNXbEZVRVZxTkF0TklkbmxSekNNSE8ySnZDTTJaYjVFdlRaWkdpY2NUSERTcm0zc0F2Z0lXY01qYTM2WEFfTkRKc2tWZVljTVpCZWRRMW5TUWRqd00xejVsTS1LSGpWRllaSi1OVm15aFZ0OXFQMVFjNDBFTVpzbzVSMm54YVBWWHlCUTVfTQ?oc=5",
+          "source": "TipRanks",
+          "published": "2026-12-14T18:08:23+00:00"
+        },
+        {
+          "company": "Cisco",
+          "title": "Final Trades: ServiceNow, Cheniere Energy, Cisco and ATI Inc.",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWY1MzBkRUlTTjY5bTBTblZVRkhiRExrbWE1TTVHYXktelRiSWY0SGM1bUV6VFFiS2ZqWkp6ekt2MlMwRzNRX080aDdkMGZXTkZlNlBjRzQwQVlmX3pjY3VacEtMcXhUME52RXZyRkpfcVFXcGI1b3RubFU3VEhFb01Od2sxdl9oa1NIU2RLclBLYnNyczkwcXRCY1Vsa3lXT0E?oc=5",
           "source": "CNBC",
-          "published": "2026-12-13T15:46:31+00:00"
+          "published": "2026-12-14T17:52:24+00:00"
+        },
+        {
+          "company": "Marvell",
+          "title": "Why BofA Loves Marvell Technology Stock After a 41% Slide",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSk1zMHphYS1rZU42Y0FNNk43RFlJTGwzOWRBTkxKbGVDVU5vZkIwR1o4V2RuTF85OWlnYmMwV214N3hYRU1hYzNBRHUwOGVSbmNPVFJhWUdnOGpSOWUycXlOeGVONGJnMzJaaW5TZkMxWVd0LWF5TTd4RUZDQW5LMG1wdUN4NjVFSmRv?oc=5",
+          "source": "Barron's",
+          "published": "2026-12-14T16:56:00+00:00"
+        },
+        {
+          "company": "Arista Networks",
+          "title": "Arista Networks Rises 4% as JPMorgan Adds It to Analyst Focus List With $270 Target",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkFORURFQmFyZGgyUHdEQ3NycVV4OXBZWTZBYmxzNC1idS1jdjBXa3ZQa3RzbDl2bmZQRFdvT2pCRlBsWTVYUFpjaEpMcm43VGcycGlnbFc2WjlYbmFGWlhUaUJHSUk0aWJqWEMxdXBaNDZqY2k0WGtDeGxZRWdLREY4MEkxOWcwWmoyRE5RWG8tSTh4X1RYbWYzNmlWZmxwanh0aVliQlQ4YVU?oc=5",
+          "source": "TIKR.com",
+          "published": "2026-12-14T15:49:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Foundation Model Providers",
+      "analysis": "13 stories in the last 24 hours. Most active: DeepSeek (open weights, MIT) (3), Anthropic (3), OpenAI (3).",
+      "stories": [
+        {
+          "company": "DeepSeek (open weights, MIT)",
+          "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
+          "source": "TestingCatalog AI News",
+          "published": "2026-12-14T21:07:22+00:00"
+        },
+        {
+          "company": "Moonshot AI (Kimi, open weights)",
+          "title": "Best Chinese AI Models in 2026: Ranked and Compared",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5",
+          "source": "Fello AI",
+          "published": "2026-12-14T20:41:01+00:00"
         },
         {
           "company": "Anthropic",
-          "title": "The AI race's ultimate endgame: One company",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
-          "source": "Axios",
-          "published": "2026-12-13T14:11:00+00:00"
+          "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1IV2dDcHpHNG11YWp0NHBPSG5OMDVEaFZhWm1fcFo0Y3JJQzZBLWJjMnozTFRGOTVuN3l5VHR2X1R1R2dNSExaeEFZS0U1Rk5oS25UQVY4MDc5bFRHSU5uaHoyWk5VVDA3Mm1KT1pxSGdKcEhhNjZnZFlHM3d2ME5FaWhZZFFXa2ZkdWE5QTEyWERQcE05YTVma2pzZEJCbUVzbFpxNW9sMXRISDlBbmwzb2k?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-14T19:34:29+00:00"
         },
         {
           "company": "OpenAI",
-          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5",
-          "source": "The Decoder",
-          "published": "2026-12-13T11:22:52+00:00"
+          "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmRCTGlCRVNTUVlxbkx6OVVGb01xbF90eVdhZWFoaXRzclR4X2RYVGdpY3lTeUVuMDRseHRGSk5GZkZnNjhxSDFaQ0tYSFhpZUQ4aEM4a092MUhOMkx4dDk4aUhRQWVPRjBJcEV3TW54OG96SEtXSGJuQW9pMWtRRC01UXVHWG5tbXJnQ1RZTmJlWk5HNWVkWm5MXzU4dFZ4a1hXQWZKSURrRWg4ZGFfSDYwM0s2N0hyZWRQRHhKR05nZw?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-14T19:00:09+00:00"
         },
         {
-          "company": "Z.ai / Zhipu (GLM, open weights)",
-          "title": "GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
-          "source": "Fello AI",
-          "published": "2026-12-13T03:34:34+00:00"
+          "company": "DeepSeek (open weights, MIT)",
+          "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5",
+          "source": "VentureBeat",
+          "published": "2026-12-14T17:32:37+00:00"
         }
       ]
     },
     {
-      "title": "Memory (HBM & DRAM)",
-      "analysis": "7 stories in the last 24 hours. Most active: Samsung (3), Micron (2), SK Hynix (2).",
+      "title": "Semiconductor Equipment & Lithography",
+      "analysis": "12 stories in the last 24 hours. Most active: KLA (3), Lam Research (3), ASML (3).",
       "stories": [
         {
-          "company": "Micron",
-          "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajYwSTVfMjUwbmo3MUgzckhvNFBEODZUZE5CdW1XZ2hMODBIZUpseDZJMTltUUFEMVBvam94NlRzWXZzNUprWWVNbWs1cy1qRlJCemxMOVE4NndPbmJvcmVqMnhvTTVHQ2JUX1lfMW9pczFQN3BDWGRuaEs0cnU0VnhKOXlfTGx0bzNDT0NQYVhtOUE?oc=5",
-          "source": "Barron's",
-          "published": "2026-12-13T19:00:00+00:00"
+          "company": "Tokyo Electron",
+          "title": "Weekly Recap: Tokyo Electron's report set for February 5 and average target falls",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1p0ejZBVEZpNVNhbktxSmN3MFN0emcyMHlCemdwRVBjUXEyZEg0SklkZEVadnVzb3prT3BiSmVlQ09jUU1OUzY5TEVvQnpIZDd3UDI5MTZPRV9HalFrSmZuWTNydHMtNUhrV3VDSG1JWkdfZlJJUE93UE55Nm5XRWN6ZDlRSjFKZy1wNDZaTlV0UzN5Y1N5YzZjSG14LWJsT1g4VndTWnVweTdrUkhVdzFsRzA1MURmUHFock12OVY2ZXBJNkY1QXJCTk52R2p3V2xpUFpBMlFUZw?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-14T22:00:00+00:00"
         },
         {
-          "company": "Samsung",
-          "title": "Change These 5 Samsung Camera Settings To Get Better Quality Photos",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkstTFU5bGN2aU5RU0lSWHVTSVRTc2xURVRhYURvUk1KUmpaa3liVDN4SElhQWVic0hwTjlFZm9Xa3JXemx2UHRLenFTR2VJOFhqM1dvUGdvY193ZnliNWxvQ3luYkZwQ2p3TDJMc0lzSXc0NWRQMThQRGdfQWpobDJsa2p5UllPb3c?oc=5",
-          "source": "Engadget",
-          "published": "2026-12-13T13:45:00+00:00"
+          "company": "KLA",
+          "title": "KLA Corp. stock underperforms Monday when compared to competitors",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUNFM0t0dGVsSEc2LWUyM0gwaXhBT2l6WGZSYVlmQ2J5T0w1eHE2X3N2eUwzVGU0dUpMQ2dWMDduZzdQb3dUR1dWSnhpclE0LXNvM0hkd2k2ZjhDUUUxdlI4NUJjakgwMmdjYXByNEFiTTlMT25xaUtuN3Y2dmZVWWJGZ09Ua2dNc2MxY2JBUUVPdzRUd3VDNzBySVNOOVdGYm9icDVSMWI5MEd1U0hhb01zM2FHUnQzbTY3Rm5wYlAtdw?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-14T21:30:00+00:00"
         },
         {
-          "company": "Samsung",
-          "title": "Apple and Samsung Stole the Show With Their Passport-Size Foldables. Will 2027 Bring More?",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02WHNRMmpZenlfaGNXZVlPUURTeWFRSkN3RDdxTHY3bGpNN1VQb1BDUXM3eDM4YVBaa21DREMzUmVvSEo4Ylhmb3RnZV80SExXQm53VjZTeG1ZN0NQZ0ZFcTBDR1UzMEVzRm9VdHZmamh1NXJCSFlV?oc=5",
-          "source": "CNET",
-          "published": "2026-12-13T13:00:12+00:00"
+          "company": "Lam Research",
+          "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzRjUGJLWXF4N3p2ZXZ4bDVuc1phWUk2NjhwZGgzeF9BbFY4N1hXNHE5WVN1NmdZQ0M2OEZKU0ZCWFJOTy1sRWRXOFNHRzN3T2RHTHg2c29FVXpnczI4RVJsMXJ3ZFRHdkJJWWJfRlZORXZQVk9OdEFOeGgxRXRrdDFtWlB1eGc?oc=5",
+          "source": "Lam Research Newsroom",
+          "published": "2026-12-14T20:55:59+00:00"
         },
         {
-          "company": "SK Hynix",
-          "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm9JOHBBM1pPTEYtdlgzNzkzdTBTRUUxa0w1cjg3WDM2UjVGU09lLUw4OE4yZHEtaVVjNlIzXzQzNWZMR3did2JRWUpoNW1Hc2N1WDlsZjV3N1NOWGRkaXltTUVxRV83LVZyR3dDVHVQNE1QWXpBLTVGSmxEci1lTHZ5cEl6Vk0zQVBWYVJjUENyLWc2MnZic2hUb2VaYmdZeDVnTlhfTmFGd2NXWnI5NDRKN25fb3AtZ1VuczlWZmV3dXRUb3c?oc=5",
-          "source": "Investing.com",
-          "published": "2026-12-13T01:01:43+00:00"
+          "company": "ASML",
+          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-14T14:32:45+00:00"
         },
         {
-          "company": "Micron",
-          "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ052UTRSUFRpWFdwWlE5U0hoQnh3RVFpdXlxWmtOM0tUaWhSRnU3RnJrajQxcjlhdFZTVU41ZDdoUnBGcGNncmEySlRUZi1fMDJYem5Wei1vdW9DbXRlRW05VnM4d2JiYWFVQ204RWQ3N3c2aWU1LTNWdVFPRHN3QUUwQ2VRdHExMkpNTnBZc3huUFl1c2JUak1rSlZmRkRv?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-13T00:08:00+00:00"
+          "company": "Applied Materials",
+          "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1NBcUhZZTdFX1lYeFZtVGVCejNMaGFZamZhZ1g5SXFIUGM0b2dvdkN1ZjlBMUZRdGU4Um0xT1F4cDN4OXlGWTRRSWJGSVA2em1nUkdfMDk3REp2aFFBUlN1QVpBZ05PaVlhSzFGc1dTa0VBN0ltU3dIRVBFR2hvUG1nc05iSmdNM2lIUzI3RHRJQm9oWFdEU0R1eE5Na00?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-14T13:30:04+00:00"
         }
       ]
     },
     {
-      "title": "Neoclouds (GPU Clouds)",
-      "analysis": "6 stories in the last 24 hours. Most active: CoreWeave (2), Nebius (2), Nscale.",
+      "title": "Storage",
+      "analysis": "10 stories in the last 24 hours. Most active: NetApp (3), Kioxia (2), Solidigm (2).",
       "stories": [
         {
-          "company": "Nscale",
-          "title": "Nscale\u2019s Pause Shows \u201cthe Era of Cheap Money Is Over,\u201d Says Steve Eisman. Microsoft\u2019s Nscale Deals Look Shakier",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczhKbkN1b1g3eGgwam0tejBIRmN4WGhUVU5ITjdoYi1EZVR0LTRsWWptMXJwWXlBQlB5RmxwaUdPWmZ5cE9GWndjUXAxMDVpMzMwMzZ6WnpDQ081VUtLR3luLWxJY043SFZPbWdmU09aVU1scE9yMEtLaElJSDNjTXBSNHFlaXBsbHIzSzBhSEFFb2NaVXJFVQ?oc=5",
+          "company": "NetApp",
+          "title": "Former NetApp Executive Kirk Kern Becomes HHS Chief Technology Officer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjFiR090d0lySWs4RDd0czhwQVgzNTVrVjZLdk1QM2JoRXlTcGZGcGVkbkcwaWRNenZ4RzRxd0tGRDZwYmM5ZC1zdlROdnJMNjJYVXJGR2pUUWdJdUxSX0VFMTJTZ2tQRTJUNjZ0bnpYUzNoOXpzZmoyS3BnR0R1cVlkVWFlWnlhMXU5NDhPODZUdw?oc=5",
+          "source": "ExecutiveGov",
+          "published": "2026-12-14T22:42:06+00:00"
+        },
+        {
+          "company": "Kioxia",
+          "title": "Weekly Recap: Kioxia reports profit growth and approves buyback up to \u00a52.2 trillion",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9NQ0lSc3IwN1UxS3FSMllCVzdaS1A1OUZWTUlYSkxoV1BiNWdJcVV1V2dsdEI5ZkljMy1kNzZFWmwwSVlzLVRRQTJuS1VOdjlNU0pmMnlFbGl5WnZZRmEzbHB1dmEzUkRtT0lUcmpvalhvVzlKUVNiT2ktcG9ZQnEwWlk2cFhHQ0o1czRqWjg1bWdURVNMRmRiR2F3NWtBVEVodDd2MEtmWVpaRW5tU2FmbHd6eW04MHhmUV9iR244M0E4U01pVUlkelcxOUlLOWFqRTVhb2dmMHM?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-14T22:00:00+00:00"
+        },
+        {
+          "company": "Solidigm",
+          "title": "Solidigm Fits 2.5 Tb Into a 240-Layer PLC NAND Die, Out-Storing 332-Layer QLC",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2ZzMGR6YUIyaGJfcmszZ1J2ZXpBTXNzMTl3eEhlSU1JeWRoV3ZEMWdncVpaOWtPWkNlZV94UDhkb1ZhVWRLWEhzWVZfT2xTRDFiLUE4VU55RzFESHhJdENNUjNVYnY2MVNLVlFfenNMTl92aEdVZ1BFVU11a1dfTGRMekhPRklra0kyLWdvbmJPb0NubWJDTXdVcVBjeDBPNFlTejBsQQ?oc=5",
+          "source": "Hardware Busters",
+          "published": "2026-12-14T19:08:12+00:00"
+        },
+        {
+          "company": "NetApp",
+          "title": "Will Raised Guidance Change NetApp (NTAP) Narrative",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkxHWjl4MDJ4Y0FwbFY4d2dzTFluaUdST1dZSldFZnhKS1Eya2NjTjhaSW55NURneS1jdF95T2JyR2hPRzhmaW8tZDlyLW0tQ1U5eGRIZzFIZGRCdGRZOFFrWGVBUEdDZ01WcGFVRkdGU0hFN2tYOXQ1T2VZUktmV1JBazBVX2xfWXFDUHpYTzM5RWsya3BLSEl3ZVVyN016?oc=5",
           "source": "Yahoo Finance",
-          "published": "2026-12-13T18:36:29+00:00"
+          "published": "2026-12-14T18:13:36+00:00"
         },
         {
-          "company": "CoreWeave",
-          "title": "Opinion: AI Borrowers Will Pay \u201c11%, 12%, 13%, 14%, 15%,\u201d per Chamath Palihapitiya. CoreWeave\u2019s Bonds Already Do",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1RnTnR1UVM1NFFBdkI3MTlBYjdpWE53Q0JTV3ZIMm5mM0tmdnliS0NoVDVpSXA4dzM0WlZhTFJtbmYyYnNKRGNkeTZDYngta0hGNUhVbWFXaU4tNVg4SVYxOFJUWUVTbFgtZEtCQWowWWdUcmFLcVZ3WXFfaFBEQ2NGaVRKSC1QMkVjaHJLdjIxYTVFWUdJ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-13T17:20:59+00:00"
-        },
-        {
-          "company": "Nebius",
-          "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1VlVWxRWXlOa3VCSElDcDFiX3BZWHJ1Z2N3ajB6dzB3VGNhdUdxSk8tYlBqNzVBRmwwZlJHaHljNzhpX1NqdW03QUNHTFBtaGFJZm5qT0JKbWVDUVdXSkM0dmRmaGV5ZU5abHI3Y3drTGwxajJMNWljdGZ2T2s5QlBnYWtDT0l2Z0h5TWtEOUdKbllOcWt6MmdxU0ZQcUpHbE5j?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-13T14:05:33+00:00"
-        },
-        {
-          "company": "Nebius",
-          "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really \u201ca Hyperscaler Model\u201d?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVZDWUVBU2NrbjJtamI5VGFIc2d6SjFISVNWSmN6bnVDdjFMQkl5eTNWdlhhWjFOcmlsbDRqeVAyNklMNDg4OTdZd29BNDhwMkRrbk1Kb1cyZG51ejZzYVVDQ2hqM1BUS1V5OWNkOGc0YkpMbndxM294TUE0VzVLT1FQa3VyYlllS1ZidjU1SENrUkxudkpycmZQNzBaemprV0FNVnEyZERBWGN1N2oyR09B?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-12T17:13:17+00:00"
-        },
-        {
-          "company": "CoreWeave",
-          "title": "Anthropic Is Joining the Nasdaq 100\u2014and CoreWeave Is Getting the Boot",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmR5UzhTYkZjNXRkQmRzLURnRV95S1V0M2dTZDFFcEwwX1NnVl9BVU1PdzVNOW5XOEFCY1FHeWlJWDA0eUM1dEpCRGhYcU5GUVMxWlhxQjh5alFqNVBuNVhHQkpXNEV3YUMzaEljNzIwWm9oMkg5bmZQUDgydUtWOFYtN0k?oc=5",
-          "source": "Barron's",
-          "published": "2026-12-12T16:18:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Quantum Computing (Adjacent)",
-      "analysis": "6 stories in the last 24 hours. Most active: IonQ (2), D-Wave, Quantinuum.",
-      "stories": [
-        {
-          "company": "D-Wave",
-          "title": "QBTS Investors Have Opportunity to Lead D-Wave Quantum Inc. Class",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDJHOTRSbGtiakxsTTcxWmVKSXdCOE82eUZxMzBTRTBsQVpWbnIyZlhyenQyT3JRa2drcldReGt6YjhBVUZucnA1U3BvLXdWak8xdUZ0WlpEODIwTVdKQ0FET256R2xtd2wtYWJoZ0lGNUJoZXgtSUlkTTJlRU5FZkJYMDZla3lMOXlZdGNmdmFsMlFRU1FScENxMzE2YmRCRWl5T0t4bkFTRFc3d0x3?oc=5",
-          "source": "The National Law Review",
-          "published": "2026-12-13T18:35:20+00:00"
-        },
-        {
-          "company": "Quantinuum",
-          "title": "Forget Rigetti Computing: These 2 Quantum Stocks Offer Far Better Risk-Reward Profiles Right Now",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblpPVzVBejBHTHZTanVrYjQtenpDY21wZjBBU25FZ1lWRlIwdVpVNFQ0N0o1Z1hCNV9zYzJMLVhCMk8zeEZKUG9NTGE2Y3FsX0RiRHJHVE44bHB6NjRpZmMxdUlRNHZiRWdFd3NLcnFfZmdrUnd2cWNoVmpzRE9OdUFkX0VERmtsNlhmREZyenluZ3BZYVR3alplR2p2TzhFaThNMk5Penlkd1h0REVXY19lX0I1U0p0R1oyVWc2STZwU1JVRmxwQ1hqdmI4RlJGZ1dRQg?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-13T18:35:02+00:00"
-        },
-        {
-          "company": "IonQ",
-          "title": "IonQ and Honeywell Aerospace Expand Quantum Partnership to Help Aircraft Fly Without GPS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzB5RzZxTWROUzNfbE9KMWJvSXlMNnJCWjlmVkcyaVF1WGRlQzdpNEQzaWNhYnQxODUxSXlLOUxLUTNSR0prRVFWd1dEQkZTQWZQLWg4OE5mSmR0NVZqeVZlSG9HQWhoTVphS0lrWUlLbGl0LXdtRG5wT3lxX2luUGZnR01zRzQ5UEc1MWh4QUQ1Z3RiN2xIa1pPa3VQQ1BzNWswa1hfU3FNZnM0RUNSYlVNdU92MlA1VVE?oc=5",
-          "source": "TipRanks",
-          "published": "2026-12-13T14:55:00+00:00"
-        },
-        {
-          "company": "QuEra Computing",
-          "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEpBdEtrNXVTNXU3LVRyYmJ5c3ZNN3FlTEltNzZ5TDlFMWxHa05aUjhRWjB2dmx4US0ybGpIT2JqMjVfWmJKanhYTTJ2UDRhVlpvVTdRcjc4N3lzcE54LXNHam9UQWhBZUROX2lGVUtBazM4MEJ2TzkzMURxSjQ0VnlINF9JUU4tSGpYc293UVZBcjhPc0hyYlpLQXR1MU1vQUN6djN4WC1hc1RCbjJWTjFCRjFPdE9UWlBNYU1iT2ZEOC0zWnAxWWdMZTJyaWpWTVk0R2J2VDhad3dlZm9Z0gHkAUFVX3lxTE5zWjg4QmNqZzY3YmdaLVhlSEp5NmY3VzV6UGVLQ3VMcXdWQWFUeVd4VTFrc1VYbDRKWndsSVNZNVlaVVRzUGhoc2NOY0pOcG5fUE9HNUNYZkFWQmVhQTZkNEktalNfQ0R5WDM3MHh6LXZrbVlRRWYzNVVDOVplQ2FRSjhXZnRtNTNkZHNBcXBQR1VFOXVlaDJHX2hodzBNNmdtRkY2RzN1WUNZaE5FWXNYZ3ZzT20wTTZNSXZVbFB1Z3k5M0dCUmx6c0ViQ2xuZzc2ck5fcHFYcWY2TFBuY1pVSnpqcw?oc=5",
-          "source": "Quantum Computing Report",
-          "published": "2026-12-13T03:27:51+00:00"
-        },
-        {
-          "company": "IonQ",
-          "title": "IBM Sees \u201c$30 Billion in Annual Quantum Revenue\u201d Potential Within a Decade. IonQ\u2019s Lead Faces a Giant",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHpnelVZWkdieWtCTWxlYnFYYzZDdkk1SExScG41YVdCWlBiUkFIUHNYOGRVN2pjeWM5R3FYY05QMmhjU1k3b0RGdmFWcE94bXk2WUNpdEVLckRTTk9WcXB5UVZJa3ViTjBFZHdsR0dDOWg3NElVZk5jR2FpSmNjdkhrMDFwUUtibkVYQVlKOGpUVjJ3bGNSZHAyMEg4dTd1YUNtNDdmdUN1WGtjZzVXaWNDLTRwbzRhRHRPU2dybw?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-13T01:07:30+00:00"
+          "company": "DDN",
+          "title": "DDN journalists on Capitol Chat panel hosted by League of Women Voters",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMTJ0SHJmLTRZdzhzM1g2aHdEbGJHODJRZGFsOTB4bEJJNU8wdEdQaUdfbXRVOFZITWRQcFkwRnF0S21sZXRXQWNydDZnWVBVdzB4SnNicGhpbDVVMG5iWWcyaU9NcHA1QzRuSURIQ1d1TDRaWVVkMk1rMXBmNFZmbTctRE01MkFaWUZ2ZjUwODZjUWlCcTVZVzE2RS0zaDNKU09mcFc2V0VHVExNSWZsRFZCLU9ya0pjX0dBa0RiQnlIcUtQVVl4M1RqaGdLNFlMSUU0V0doZzFjT2xjUERMMWVlUExKdDRwRFZYbXprcw?oc=5",
+          "source": "Dayton Daily News",
+          "published": "2026-12-14T18:12:13+00:00"
         }
       ]
     },
     {
       "title": "CPUs & Host Processors",
-      "analysis": "5 stories in the last 24 hours. Most active: AMD (3), Apple Silicon, Intel.",
+      "analysis": "10 stories in the last 24 hours. Most active: AMD (4), Intel (3), Apple Silicon (3).",
       "stories": [
-        {
-          "company": "Apple Silicon",
-          "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kUG5rWVl5WWl4aDIwU3djRWlYWEhRWUtTMzk5OVNwUFdaS2VIeDc0ZmtaczJrbnNrNHhzbnJrM3FhZlhYd0VxOUpLeGpsQXFkcTlZN05CR2VDZ0M1ZmNfdDhR?oc=5",
-          "source": "Phoronix",
-          "published": "2026-12-13T20:12:00+00:00"
-        },
-        {
-          "company": "AMD",
-          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-13T08:30:50+00:00"
-        },
-        {
-          "company": "AMD",
-          "title": "People Are Buying Fewer PCs, And AMD Is Actually Happy About This",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDRST0ZsTXp5ZjBxNWdkcDRLVmlkMGpPZGhSRjh3dy11eXFEZDRfajByVVhxeFItdW5heDIwWlJHNGJCTk5oYnFtQ0p3T09LVm5vYWlFVllFT2dTajU0aGZkbEdCejE3QWd0bGRBdXVLRkQ3Qkx2dVg2Ty1IcGZOVWFpY3hEakdHT04zTGN1aFI?oc=5",
-          "source": "Engadget",
-          "published": "2026-12-12T18:00:00+00:00"
-        },
         {
           "company": "Intel",
-          "title": "Intel Q970 \"Nova Lake\" Chipset Platform Map Leaked",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkFsOVpfN0p3MTR1cWJmMEpWY0J3Zk05dlBhWHFUdGIxUHVRSFhRVHo3RWZrdnJaRGtIVWFXNHN4bzd0cG1VejQ0QkU0V3JsdDdZZUhSRVhnQm90bERQbXd4c2FCRE5UT2ZHMXp6QnBDcFpiMTA0b2ctRjR0OHVycW9wSklSTGxnTHU40gGQAUFVX3lxTE5VOG5DUW9lb0IwMjI5VUpmcDY4VHIyUU1XbjZHTTEtd3lhV1Z1Nkw3QkhFZW5SdTBDTGFtWHVfcUhuM3daeXNFd29fN3hZUnVXV3E3YktiR2VaeGFBOE9XMms1MjVTWFJZOHBpcy1rQUpCQVg0cTBlQWdZNDhRcnNQeDNudU9mSTltNkhvdmxUbA?oc=5",
-          "source": "TechPowerUp",
-          "published": "2026-12-12T15:48:46+00:00"
+          "title": "Jim Cramer sends a strong signal to Intel stock investors",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjBNeHNtZFJJRlBiMUQ4cHI2TVlzTER4dmxEZDdQRTl4cy1QSnF1V1k5WDRVejhRTG9QTTY3MzVNSERVUzJQc0JpV3NKZ1VfbTV0QVNyNF92MUFndklKQmw5VWtJVjAtOV95U1RGdGhtaXdEZXhfV0FkMUtMbzVLX0hLY3Z0eWJXYzJPY0cwWVJpeXR0Y2MxZy1Bc2MwaUpsNHc?oc=5",
+          "source": "TheStreet",
+          "published": "2026-12-14T21:39:09+00:00"
+        },
+        {
+          "company": "Apple Silicon",
+          "title": "oMLX 0.8.6rc2 has trellis-coded Apple Silicon quantisation",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzhHNVBleXEteEQ2TDhvQjJxVlhkMG5HcXF2OG15OVBjNHhRQi01YkJXRGJZRlhKZ2FVdHJKU0ZVX0dmM19lZlduQ28xeTFwanpVMUhmWWJiMEZNUEhWYmdlSHZlbjZ0R2hHcnpTeE0wbGRYSlQzNWNPUzgwTjlPUGZITmpWM19nRTltRHotNWc5ZXhieUE?oc=5",
+          "source": "Developer Tech News",
+          "published": "2026-12-14T16:16:01+00:00"
         },
         {
           "company": "AMD",
-          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results, challenges AMD's X3D \u2014 unreleased next-gen Core Ultra 9 4970K BFC CPU chip leads AMD's 9950X3D2 in single-threaded perf but trails in multi-threaded w",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPb0tBSlZoQzlubE5DRnJPcHQ2WFI2RDJXdkpyV1cyeVFLYXJtNnpQdmpJWUxaZ19HTEhrLVFLb2lwc3dtOXdHNVk0Mm9CaUl4MlktR1BGUUlUaXlJSHlDZjdPemZsRDVXekNxY0NNanlKN1dYQm1OejdaaUxWX29CaU1tWGUweWtJaGlPMHJ2ZWhHemI1NW5ZaVRqVmNLVlJIVmJsODNqTThJajV1SDRWeHVicDMwUHVVdzVJOWtwWTJNQk5DU1pNMnR3aGxwdzhzUTZTVDhmQU9odnpTdFlpZWd0cTl1R084ZDA3azJPbjRhWDhWRzB5ZU1Gdzh0VHFfcmhxdHdKdjV2YmVEVTRkV1c0aU9IYTB6X1ZKSVpvT0VIbVdMMEs0UlJUdE92OVlkZXgzdThlRmdVOXlacmtYQ25sMU83cjA?oc=5",
-          "source": "Tom's Hardware",
-          "published": "2026-12-12T15:40:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Chips / Silicon",
-      "analysis": "5 stories in the last 24 hours. Most active: NVIDIA (2), Cerebras, SambaNova.",
-      "stories": [
-        {
-          "company": "NVIDIA",
-          "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmwydnZOVGdKLXhRMmo5bThmU0RUQURsaEZZWDhNTUlKdFNaMnM4c1BLTURNcnpXOFJQUEJ4U2JNTVpwOEF5ZFJIcV81b3paUHkwcV9tQ3E3bEVFQTFEM1c2Z2Qwd1pFNWZWcWhNaEo4b05DV3pkN2FUNjhDSUY2czQ5VGRfaURDTGVUc1d6SzNUTW5wcDUwRlg1bVY2TWQzb2xfOWFHMDJaVnFDRHJPZnRCdVJ6YmcwWEpxazB2UQ?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-13T19:26:02+00:00"
-        },
-        {
-          "company": "NVIDIA",
-          "title": "US commerce secretary faces mounting scrutiny in Nvidia scandal: \u2018All roads lead to Lutnick\u2019",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHdlRVBqczk4dmFLUUxvbG9PN016eDhqMk51elJVZWxGXzBTc0VGZU1xRDIxVnVxTDdUamVNZWJaaWxLWnBhSDZPc0RvdVFWT0NvLUp5ckRYT0RPby1XZXVfM0s2aEgtaU9ublhIOV9GYWhuM2I2b3FSajBDZ051Ymllcw?oc=5",
-          "source": "The Guardian",
-          "published": "2026-12-13T18:23:00+00:00"
-        },
-        {
-          "company": "Cerebras",
-          "title": "Cerebras says Inkling 2 Small is live at up to 2,000 tokens per second",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGTkpKSmZVVFBEY0tZNUdvejVWa0xyMnBuamZKdzAwN2tmMDVNNmk1UUpoTk53bEZ4RjN2WU9uNTVVdw?oc=5",
-          "source": "Digg",
-          "published": "2026-12-13T11:46:24+00:00"
-        },
-        {
-          "company": "SambaNova",
-          "title": "61 Open AI Jobs in Austin; SambaNova Has 40",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xOElfZnhLSXNrYTRsMUdoMXd5eWtpV3dQQ3c3aGgxNjBMR0xkUTZ1LUhiVTNtVFNjWFEtVWZoNWZUdlhhZDM2ZXE3ZU9VTTMxdVdzMlMzWFpCNVBIMFdGcnVDeXlHMjRrMFVzMFM3OFVLeXZNMWIwcWZn?oc=5",
-          "source": "FourWeekMBA",
-          "published": "2026-12-13T09:57:50+00:00"
-        },
-        {
-          "company": "Google TPU",
-          "title": "Ai2 Previews Its Next Olmo, Trained on 3,072 Google TPUs",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHY5eHFqY1lReGhOWFRIM09OaDRwdDl1bzlIcDkzdzdIcktWb3ZHeFdMV0llQVBBbHZlazhqeGs2VDUtWVFiZEozV3RldHg2TkZzQWM1RTN2QUdJbGJCM3hVLWxTZ1JIYldqZTVvaTBkejhRTjlLa2dPM19HWTFtMWE2dFZ4aXJWRzVsZEZieXFreU0?oc=5",
-          "source": "The Defiant",
-          "published": "2026-12-13T09:05:56+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Critical Minerals & Raw Materials",
-      "analysis": "5 stories in the last 24 hours. Most active: Freeport-McMoRan (2), Air Products (2), MP Materials.",
-      "stories": [
-        {
-          "company": "Freeport-McMoRan",
-          "title": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next.",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZC00NlFhS19KMUxXXy14MEpseXpXdkl6MGFKRlZPeFp5dE9xSll6VWFxSzdMdm1DdExNX0tiWTlWWHozdHBmRVRiMF9UN0RTS3YzSDUzWG9JWXJfYWh1U2NSYlZsRnd5ZXZFX1ljdHVESGNHMVZIYUd2cnRZdkFCLWVCUWJ5UGkxdHJNaUxSU2pwZHJ0U3VTNHFKOWVLdw?oc=5",
+          "title": "AMD Is Down 16% This Week but Still Up Nearly 88% This Year. Is the Pullback a Buying Opportunity?",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUEVkTHBUdkJOMzVGUnlFTTh3VTdRN0ttLTRmTGx5QXhyUHk4c2VyQWdWSFpjWUlycVROYWFWVU1vX3JzRTVnQmpVS0tvUGU5a09QTHRrOHM5c1NSd1VyQnhTcC1sQ3BJcnBHaDRUNEFqZGpyQ0pXRnZfb3hrRC1HSHNaNHZfZkxQWi1rd2hSanU?oc=5",
           "source": "Yahoo Finance",
-          "published": "2026-12-13T17:20:01+00:00"
+          "published": "2026-12-14T13:17:11+00:00"
         },
         {
-          "company": "Air Products",
-          "title": "Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjBFOUZ0NjUxSnVLeWZMang0T1VmdmxvdHQ0N3JJV2F6ODBVbnE3aFBRcms1RlFHMXVZYjJPbWJzVS1FU25mLUdWbHljbElfNEtpZkRmSFpxcFNZVm1pQWpHRTNpaDNYVFdfd2VtS2J5YXVfTDdEc0tRUERuSEJneGFHM0xYYWpMTkF0MklFYWRwRWFlRGhGa1pVUTRGNUhaek9BenVIdVJDYklzQzY1TUlWSWplSEZ3aDJVT1REeS1NV3pJOWstd3JyajlGWEg0T1NBSVBJVzJyQmRkRFNacTZBTdIB4wFBVV95cUxPUzE3VWtoeXpkMHlXV3pxWUNNT0FtYTJfeGZwcDMweG5pZzZYN0xrTUtJTHcxQVhlSW5wN213NmNQMEh3NnoyeXFGMHlVOG45Qnp1NnJDaE1TbGlDWTNnSzJaZFIwREhmNUlFYjhKNDNrem9Ya0ZVTlhDOEZUaVNtVHBHM2FSOHNpUU11N2dkRmZuR09hR0sxZW1WVE9hQ2h4bVhsSzdIeDZSTk1ONmdTM19WWU54V2luZDIxZE5NTjh4MVlLYlcxQTV4b0lITkRhbHJ3MTdKX0tIbVVzNy1Oa0pUSQ?oc=5",
-          "source": "Qazinform",
-          "published": "2026-12-13T16:53:47+00:00"
+          "company": "AMD",
+          "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-14T13:05:02+00:00"
         },
         {
-          "company": "MP Materials",
-          "title": "InvestingPro\u2019s Fair Value called MP Materials\u2019 48% decline By Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDNQWmkwSGREUk9rbXZ3ZVZ4R1hBSFQ1NnNZLW03SmFyLUREc3VsRzYzWF9fTnlRSUs0OHNMMEJVQXl6QUJzY3ozSmh0QmgtcmFJODRDQzFHRWdqaVJSUzNzQXhxMXZYX0hsazlFNFVYZmp4NnZmaFZLYlUyX09XUnc1YTNKUU01UkZzc2ZMdnJVQ0thODZJZjFNVm9rdHJEYkdwanpLOGFhSWxvM01PZlQ4OGZhTDA?oc=5",
-          "source": "Investing.com",
-          "published": "2026-12-13T11:20:28+00:00"
-        },
-        {
-          "company": "Air Products",
-          "title": "How Many Shares of Air Products and Chemicals or Cabot Pay $1,000 a Month in Dividends?",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0tpQ1U1VlFJekZqWUxpZ1BzSVFya2JFOU1sWHhJaTBwc1ktTjNZNlJRQkFORlQ3ZkVTdjNoVVRWNDdidVdicGhqc1oyUWJIOWFudnhrVFBucDdxVkZHWGM3VnY5NjVXQ0l2NkIwTlZwQ3dxOEEwYmZRU0V6cDB2NWd5bUsxTWVUNzZCUGNXT0RneG5IZ3RGWUg5ckpldWRTVEdWUl9WVEN5OHhPN0VR?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-12T20:06:43+00:00"
-        },
-        {
-          "company": "Freeport-McMoRan",
-          "title": "Thatcher man injured after equipment comes loose from truck on Freeport McMoRan Road",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcjUxSEw4Mko0aFZ6LUJiZUEzX2F2dmNzQWFnUU1mNFlLZGdxRjNXaU5EM3Z4Yk91WmIxYkNLYUpMV0xWdFlYY3V2RHpYTmdITzVnWjRHbHNXRmZJWS1iV0prT3YtUFM4N3dpZ3dxTUVTSEZxTEVuQmI2bnpwMUhQYjhZQkNaeXNFOXZPb280clBySnZSNUdSMGwySFdtTGVHQ2drYXRJejRRSzh1SWxXUVZHOVhpMHF3S0FBLWM0NDIyV1NoY2JSTkRUZEp1bTVBbkkyY1RNbkFNdTdVT0E1d0w2OHdFTWw3a2x5WFQ3akEwVE5mRGZ2QQ?oc=5",
-          "source": "Eastern Arizona Courier",
-          "published": "2026-12-12T17:24:00+00:00"
+          "company": "AMD",
+          "title": "Cathie Wood's weekly update: trims Shopify and Meta, adds to AMD and aerospace stocks (ARKK:BATS)",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSndGem1HOGFvcmctdXdkNm5TaGtxcUdBRUVWc0U3NHFMZkUzVFJTajFKSU9iSE16ZEl3ZVpJU0hwX2RRUWRUTUxQc2NOenFxVjctLThMbkxvejdHN25qTmM1ZWVfTU1HdzA2aUNYMDJJV2J1Qmo3czNINXJKNXBRYjg5ZXJoY3Z3YTU1Yi1lekhhUVZzYkZsNFY1Sk1DUlpZOFpncXRvc1VWZU93Nl9Nd2huc1c5UDJ2MDhJRw?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-14T12:15:34+00:00"
         }
       ]
     },
     {
-      "title": "Gateways & Routers",
-      "analysis": "4 stories in the last 24 hours. Most active: Martian (2), OpenRouter (2).",
+      "title": "Neoclouds (GPU Clouds)",
+      "analysis": "9 stories in the last 24 hours. Most active: CoreWeave (4), Nscale (2), Nebius (2).",
       "stories": [
         {
-          "company": "Martian",
-          "title": "Santa Claus Conquers The Martians: The LoCO Lowdown",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFZXdkJielU1OUVLejQ1aDNoX0F4UHJyX2tjMnl5MzBDRHY4eUthSGJhMFBIZnN6ZWFrTDFMZjRKaVVMckYxUjJHcjRWUDdEVENUQmxvckd6MFNDM1Z4TjhHNkpZX2VVMDRLQlhMN09hWWZQZVFqcXFFLWtEbDBvVVJRWGYwU2twR2ZHSnoxbmZja2Jub3lkUUZBQQ?oc=5",
-          "source": "Lost Coast Outpost",
-          "published": "2026-12-13T20:01:59+00:00"
+          "company": "Nscale",
+          "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-14T22:04:04+00:00"
         },
         {
-          "company": "OpenRouter",
-          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+          "company": "Nebius",
+          "title": "At the end of the day Nebius will survive but it will be choppy, says Alger's Ankur Crawford",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWEzdUUyUWt5SDB6QTdybUNlRWl5eFNGVU5TYkxXRTMzdlotUTdiOEFzVnpuQ1hZTVkwS3hnMjZjYVJPUGF5Nm5NZnNiTjRKYWJYellVWnhjbFJIQXdVTTBBUjZTQXdNTG0xUzNodlRnQXExdC1iOTEzTjFsYm9FaVRka0t5ekJzRTNmWGVZdGVvRFFLejliRHlyVWhDbnh5cE5NNG10WElROXkxYmhwVTl6b29RcGN5NVd2S0wtVGVVVTZRdEV1a2MzZTZlZw?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-14T20:57:02+00:00"
+        },
+        {
+          "company": "CoreWeave",
+          "title": "CoreWeave Just Found a Cheaper Way to Fund Its AI Buildout",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa3hfY2FibWliV3RWeGg3ak9aY3VSVUR0S3lnNWZRaDR5SUtzYW1FSzlhUkpJMUdrQzJpSlFDdnQzX1lqQTd1M3Nod1BRWTZwZEM3X19hb1d0VEYxOUliMVZna1V2aDRLbk5iQ0o5RXpNd25nRWRkZUJZVGFIQ0RDMnhR?oc=5",
+          "source": "Barron's",
+          "published": "2026-12-14T19:29:00+00:00"
+        },
+        {
+          "company": "Nscale",
+          "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY1Uncwc0JucXhIZDIyQ09HZFNXdjNUaHJvalhwU1dJOERBQ1M4T1JkS2IwQU5VMkZ1aGdjVFZrdXJpTlc3YkFILS1MRmQxYjF6cHF0LUJQVE5vai1ZSm9EMjhBTTdKZ2FPYm85N3liMkNxNkZsNmh4TVg5YVVYWHdXaW9tbmZwXzh1c0J3?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-14T16:04:09+00:00"
+        },
+        {
+          "company": "Nebius",
+          "title": "CoreWeave vs. Nebius: 1 Has the Bigger AI Backlog. 1 Has a Stronger Balance Sheet.",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDdrNDNmdHJIdTQyMV9nWm1CUGtTUFZvU0taOVdGZm8yNjlGTHQ0a184YXZNX3JmbGEzWkJsVXJTeWF1UG9FcUhWTF9pZ1lfV1dxWUF6N0FmVWszcG9KaFZKX0g0bHRZSEFMeFdVRVBEdXg2Q3VlMURoQ2dqOGtjeWU2Q3lXQzdPVVNKOHB5ZHpEVWg0VXRCQjdXS3E1ajF5TEtGTEpTWnM4RlZqY0NoRWVKNXZBN1JsSGx5NzRzQQ?oc=5",
+          "source": "Barchart.com",
+          "published": "2026-12-14T12:30:02+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Hyperscalers",
+      "analysis": "9 stories in the last 24 hours. Most active: Microsoft Azure (4), Alibaba Cloud (2), AWS (2).",
+      "stories": [
+        {
+          "company": "Alibaba Cloud",
+          "title": "Alibaba Cloud Expands DeepSeek Off-Peak Billing",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2RZT1B6Q0FVUEV3eV9iYkdxSVdDWnBBbERrdlVHQzVydTEtbUVxUl81VGMwVmFjVWFNMWtmMXlsb2VCRml1bmFta2JUOThzaHlud0ZTLUJvNEFldE96VkNDb0xyam5LZUdWM1RSUVF4TmtycUxPN3RsdFJRRzM4OWdJcw?oc=5",
+          "source": "remio",
+          "published": "2026-12-14T17:22:43+00:00"
+        },
+        {
+          "company": "Google Cloud",
+          "title": "Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-14T17:11:30+00:00"
+        },
+        {
+          "company": "AWS",
+          "title": "Amazon stock forecast 2027: Why one Wall Street bank sees big gains as AWS AI growth accelerates",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSkFMRzl1QlNFeUc1RGxvZ1NlVkprc3RWYXA2THRjUmNXWXppRmpOaTJ6M1lfc3pnSGU4WjJaWlFteXlIQVBIX1ptdFlKeml6ek1lbFdPZl9McnNVZVVNTVdra1ZzRDFYeE1mYTBJcnI4STB3eENiUzR3X3ZpR2NfR3J5RFRHOWtjT2NFRWxFX2p6c3dzZE9iYXRoV1lwdldEOEhadWxMZ2FsVV9ObFYzQmtDeUdteWwzTGRMaU9YaU45SDhHM2FFOVA2d0NBaWVBU2YwYWxyZUsxa09ZS2lFZmFiempsLUExdVZET3k5bnc?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-14T17:02:25+00:00"
+        },
+        {
+          "company": "Microsoft Azure",
+          "title": "Meta Apps, Microsoft Azure Hit by Overnight Outages",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXhhMExabWdMdkkzS0xtOEFkLV9Pb0k4djhFb1ZiOHdseHJPZFJQdnEtM1VYRGpVUnVsQ3F0RGx0TFRHUmw3LXZ5bWlfWVVkcEQ5akEtZXIyaU5XaEZETkNVMmw1WGJVSUVUVFhabnF0RDk3bmpZbG8zWFJhOXRKeUlFUQ?oc=5",
+          "source": "PCMag",
+          "published": "2026-12-14T16:04:31+00:00"
+        },
+        {
+          "company": "Microsoft Azure",
+          "title": "Meta, Microsoft Suffer Outages Across Services",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
           "source": "WSJ",
-          "published": "2026-12-13T18:24:22+00:00"
-        },
-        {
-          "company": "OpenRouter",
-          "title": "OpenRouter says 82% of tokens went to models under three months old",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uZGVMSHdLSmREZ1BreGFnMWtLclVJNjkySGFLMjNWYzlTeGo3SE5ZYk9YMERldHFxbHpQLWg1NnQ5NTJ3MnYzNUttd2R0dXdCaUNyV3ozZFo2UmR5ZExMckprTDBrM2NEd0p2cWJFOEpMS0U4YlE?oc=5",
-          "source": "Crypto Briefing",
-          "published": "2026-12-13T14:04:52+00:00"
-        },
-        {
-          "company": "Martian",
-          "title": "From science to stage, turn-of-the-century America embraced \"The Martians\"",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Uc29fb3NNRWJ6V3VHUkdTcVJGNzJ5bUdWVFgwbHFaczBmS2NubE44aXB0YmpxOUJIQUJkNzQxSzdtNERpZlRmOTlVMTQyaGJsSnZUbWNqV0dvbnRDamRwY1hldmIySXZOYzk3U3plX3Bwc2xHQlE?oc=5",
-          "source": "The Colorado Sun",
-          "published": "2026-12-13T09:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Data Labeling & Human Feedback",
-      "analysis": "4 stories in the last 24 hours. Most active: Mercor (3), Surge AI.",
-      "stories": [
-        {
-          "company": "Mercor",
-          "title": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzV4STZ4VXY5MjRQdVlfaW5Sb3ZCcDNUR1hFVEQyYW9LN0txUkE1UzFRRjlwbFFkVnUxU2FHQmRnOEJZamxTd3o0UTJ5X2pNajZTUmx1TXBwcFR0YjdxeHBOMlNNSHBLQ3pFMEJyZ2tfV1E0cDd3SXE0MksybkVvMWNDbFhoWlJHZkN2dkI2UXh3NjFuR3puX0xXUzBMdHJWVVZxT2lQeTFRV21kNzRLVVp6Ylg?oc=5",
-          "source": "Forbes",
-          "published": "2026-12-13T18:24:01+00:00"
-        },
-        {
-          "company": "Surge AI",
-          "title": "Watch San Francisco Rents Surge 22% Amid AI Boom",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXJud3cwajBhQ3hJeDBoMlQyRUl4Q0ZGRFNxTDA0aVZiWlJrbFRWeXl2VHpDOXJMcllDMi1qb0MxT1RxTmExUHZRNDVBZVFpSmphdkNBeGNTOFdlbFBsZzZxSy1sazZNYmZscnZfOFdHT1RIUHpiNW4wUXJhS3puV2VPeGpLUnJkQ18tNXBUOXY0QVM2Z0RHdXhldmo?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-13T00:00:00+00:00"
-        },
-        {
-          "company": "Mercor",
-          "title": "Google reportedly suspends work with $20B AI data labeler Mercor",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTThoQ1VXRU9sd1A2X0RGN2dCdld6UXFyYnFHX1k3M3hjaWIyTF9UVlBhdDdEZzZUZHg1WDFsN1A2dk90QUV1aVBIYnZ2SmlWcUlNMThvME1kc2FqV1U3cUVoRFo0MXhqaGZKOWVnX3ZYTkhUR0ZPbVU1cGNydUMtNWgwSHpHYVpMZVltbDgwX2pkQQ?oc=5",
-          "source": "MLQ.ai",
-          "published": "2026-12-12T22:12:00+00:00"
-        },
-        {
-          "company": "Mercor",
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHpCYkxpT19IeXNySjNXa0owOGk5alJKUzN4NXZTcVZxd1NPcmplMXRsczY0OEdlOHRHMzFKY3oxWkhJVmNGRXdFclgyTkY4Z0pXUjA3VGhFNGh2d1JSRkpSMHI4cEJOS2dIdjZ6Sm9USGdkRy00NWFWWEF0TjBGb0xVU1FhWUdmR3NZdXJtWjNWRmlkVjhTMmlxUTVFVHdKdVE?oc=5",
-          "source": "TechCrunch",
-          "published": "2026-12-12T20:50:56+00:00"
-        }
-      ]
-    },
-    {
-      "title": "AI-Native IDEs & Coding Tools",
-      "analysis": "4 stories in the last 24 hours. Most active: Claude Code (2), GitHub Copilot, Windsurf.",
-      "stories": [
-        {
-          "company": "Claude Code",
-          "title": "Anthropic Engineer Explains How to Automate Claude Code Reviews",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85T0ZaS0U0SXA2SC1kS3c0cnRwMHp5SjBYRDhWS2VrT3kxYVphTng4OEhnTlY0VWt5dlRLNUF5eG9NRGpQenZvUXAxUlpNNmc1VWRWTUs0dExESDA2RlRTdWxURDZrQmctb0lDZVY3Q1hFdw?oc=5",
-          "source": "Geeky Gadgets",
-          "published": "2026-12-13T15:02:10+00:00"
-        },
-        {
-          "company": "Claude Code",
-          "title": "Anthropic prepares to merge Chat and Code in Claude",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5",
-          "source": "TestingCatalog AI News",
-          "published": "2026-12-12T23:44:37+00:00"
-        },
-        {
-          "company": "GitHub Copilot",
-          "title": "Decision models in GitHub Copilot - GitHub Changelog",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRldtWGh4aGQ5UXFEOWJVV24zT3RNT2NnYk16OEV0MURFaWJLSnFuVjRQSEhyMWg1aHgzVHFRWWNpam5ScWxKeTlUcUllN3dOLTNRYmxfVUNBbVJwWFhodkFoTFIxbzNsTVFUTjV1MFEyaG81S2hCNWJNdTRyUlRzeDdTbXZtajRVYU5UaTU5dkFwRGk4YUE?oc=5",
-          "source": "The GitHub Blog",
-          "published": "2026-12-12T20:14:56+00:00"
-        },
-        {
-          "company": "Windsurf",
-          "title": "FPT Jericoacoara Windsurf Classic Brazil - Day 2",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMaU9CSDQtQzItSW5ZbXE4ZEtxZk5UVHJXYTc5Wkl2SjdFVnpZNkwwZGhpaWJ4UFp6MFRBOHpBUFk4Mzg1SWl4OHhoOUs?oc=5",
-          "source": "Powerboat.World",
-          "published": "2026-12-12T16:47:46+00:00"
+          "published": "2026-12-14T14:38:00+00:00"
         }
       ]
     }
   ],
-  "date": "2026-12-13T20:29:52.048558+00:00",
-  "item_count": 85
+  "date": "2026-12-14T23:39:52.601932+00:00",
+  "item_count": 218
 }
