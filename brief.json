@@ -1,298 +1,366 @@
 {
-  "headline": "133 stories across 29 layers \u2014 Critical Minerals & Raw Materials most active",
+  "headline": "85 stories across 26 layers \u2014 CPUs & Host Processors most active",
   "lede": "Daily roundup of news across the AI infrastructure stack. Stories are grouped by layer, ordered by volume, with near-duplicate headlines collapsed. Click any item to read the source.",
   "sections": [
     {
-      "title": "Critical Minerals & Raw Materials",
-      "analysis": "14 stories in the last 24 hours. Most active: Freeport-McMoRan (4), BHP (3), MP Materials (2).",
+      "title": "CPUs & Host Processors",
+      "analysis": "9 stories in the last 24 hours. Most active: AMD (3), Intel (3), Apple Silicon (3).",
       "stories": [
         {
-          "company": "Freeport-McMoRan",
-          "title": "Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDQ3Z2hWS1ozajlnUnBZa1RZUFZrOS0xTEhZUkJCekF1YnktcVZIaTIxU0tfWDlnZXdhWUR0b3pXcGlKOWo3V3FfeW9PVVd1bnhWV2ZiVEpSX2JwSVc2ZDNSeFVsOWVuQnRrWWZhNTlGY2xUOGxKejBUYmhBZTVzR0ZsWkkyaXdKaW9iNEZFNEdoSlRCLThmYkpKX08?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2027-01-01T12:15:30+00:00"
-        },
-        {
-          "company": "Lynas Rare Earths",
-          "title": "What Lynas Rare Earths (ASX:LYC) Doubters Overlooked",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlg5VFBUdDdXU29qalhEOS1UVXFyQ1V0NFhPYVh6NTRpZklNTGZZbEtFOUZLV2NnQnpjazZCWk1RQXlSWXNIZ2dZYnl0V0RKVGFVVlczNjJLcmNHay0xWjF6SFJOZHRIN2xkUGpicWpOZmQyTFRmU1VFV1lRQ1FZR3I1NDREMDdnN1FJOFRGalNOcmNESlRYV2hKQ2hXS1oxRjAtSHJ2TlYzLURZU2gxZUdzUHcwcDdZV3M0OEFTOHN6NXM4cmIwONIBzgFBVV95cUxNMnNORGc1T2liRkQ4WVA2SWdrYXVBNXh0YWVTYU0xMG1aa0d0LVlSeUEwZlZpQnJmekFkUlBSNFo5RXlIV1hXYW5OOHFoRm5YSG9wY0ZoRjJpanYwakZhbnduYVd5QmVGSV85emxXR1Z5dHJFcHZLelVGTjItbVRPcGhxVFU0eElZSlRwWUlBTzdDNEJhMlg5eUxtRnMxTlRsZkYwTFdEY0RHRkp1ZzVMSHlMQzM4YjRrdU5md3k2LXhEZDFjY2F0RWp3bFN3QQ?oc=5",
-          "source": "Simply Wall St",
-          "published": "2027-01-01T11:09:46+00:00"
-        },
-        {
-          "company": "BHP",
-          "title": "BHP (ASX:BHP) Shares Look Rich After Their 110% Five Year Run",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlFoTjk4VHM2UlhqTjB6QTZRVFVlb1Y3Y1h0cGw1aUphdUE3cDlpVE9wSmczbGNJUFp4eFMxLUxxLWw5Y1dlcXIybEZTTkdUQU45NkF5M0daY1doUnM0Ungzb1RtWUN1Q09DR2pvVWtqaVdNbjhfSUgtUE9aNnMxLWI3bksxRjVoMUFLX1o4QVlaQQ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2027-01-01T11:07:17+00:00"
-        },
-        {
-          "company": "BHP",
-          "title": "BHP Group (ASX:BHP) Just Gave Investors Something To Think About",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzJQMWROWE56MWJvN29WSlJnRkVzbm9KUVBsUGtUN3JLR1FLeE1DSEE2RTU4cmNULVpyeC1jR2stcENfeGNwUWd1TmRwNXd0czl6dDBTWW5TUTkwOHJsTWgyYUVqLTc2S3NnV1dmLWlERko5Nmh3MTlGRm00S0c5M3lCQkZtZVg3SFhqeXhHdlQ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2027-01-01T10:06:59+00:00"
-        },
-        {
-          "company": "Kazatomprom",
-          "title": "Kazatomprom (LSE:KAP) Stock May Still Be A Bargain On Earnings",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTEV2dk93NVhYWW1mOVVENEVJQjdIU2RwbnZQWFZSQ2QyeGQ5SE9kblZmdjdxdGkwQ1o1SXhnTUZoYjRiYUhOQzdNUnlac01XSjhPcE53MVBrM0MxZXJNbmE5SWtKVDJTdWVNSE5nR1VSc0JTWFVCNXB5dVY4QVlHQWdiR21QOG84MnhVQ0drUUp2SnQ3cXJyeUdiajNCUHB2d1ZCUi1OUWFrRUtYQkMxbG1uYnVFTFc0QlIwU0hEdjVYN2pqcURKTXJXQ1BxSEQxYzJtQ0tSX3JmdzR0dXpIejh5Q0VHVTNYRk1ZSTM5QdIB9AFBVV95cUxOQnpreHFqdjcydjFIdEo5WTcyR21WRlJOVVhzSjlzNTIwZ2c1WmNyLVZZck1mZ2dQcl81UFVWRlA3M1hRN3FUNFNYc0NUaExIQ3YxRWpOMWVOazFQU0QyS2w5eExrYnRQMENsQUFsQXpGSnMzNWRnSGotbm1WME1nT3hsa2V6MDhFbTRkc1VVdTJpZWZfTGh0ajV6X0xYWS12LUdyVW5jRFpjMEtjTWJScm9IMFMtcE93ZDJDREtQUUtmamNqaE92YzZ6OElGUEpxYTkyMEVHQW83YVJCajBKblFwM0JPWS1qZHlLV1pJYXBFUDVU?oc=5",
-          "source": "Simply Wall St",
-          "published": "2027-01-01T06:09:20+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Networking & Interconnect",
-      "analysis": "11 stories in the last 24 hours. Most active: Arista Networks (4), Broadcom (3), Marvell (3).",
-      "stories": [
-        {
-          "company": "Arista Networks",
-          "title": "Arista Networks (NYSE:ANET): High-Growth Leadership and Strong Momentum",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEJOQTVXbFgzT29CX2I2OXVwV2lBelFxZEd4X0VOME1tSVNYOXdOc0xtUTdvMHRrSlhZZ1pUeVdCcTBmZ3RsUFI1S213QzEzLUt1ZkRGZUtCMTV4U0RRN1Z4bDZzZkNCc0hlTDM0MDRUT0lnQW9DWVVpa1NwMm9mVTJfZU5GdEJYbzZqUDBod2duUjYwT0s5ZFJfYWZHb1I2a1c3THJMc3lob0FwY1pyclJZOFJSSGhFNHd3?oc=5",
-          "source": "ChartMill",
-          "published": "2027-01-01T12:50:35+00:00"
-        },
-        {
-          "company": "Broadcom",
-          "title": "Forget Google: Broadcom Is the Real Winner if Google\u2019s TPUs Match Nvidia\u2019s Chip Volumes in 2027",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWRCckZHQWM5R25YVlRIdjhWZGJfcFd2elZDM3E3SGktSE5Pd1ZQZlhqUEtOVlhJT2tsU3lPNzh2RXlnY3h1ZzdDR2h2WDFPY3UzNGU5Wl80Y21kRHlMSC1NYUNTS1ZFM3hZV0F2cmwxMGc2WENMVUYzTDZuU0J0V2VJVzFCd0RXdHdEQjNzQUkyOU9Wd0dRQ0lxbmtYLWs?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2027-01-01T11:16:33+00:00"
-        },
-        {
-          "company": "Broadcom",
-          "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjVvaGtxNzNWb3FfRzRmTzlkc203VGt5cXBzUi1TdEYtREVQbWw4dWJDTzhmN2VFTmItcEFYRGVROHdON01UWEhLUTlJV2I4ZElHWEtEVlNtYmhNSlpVTHJVNE5FU09oRUxJbjk4RjZSdVRnNzI5QTlNeWpXYnZaMnhLdkVMWXlMTnFoNnVKSnQ2dDVoZV96aVdtX0VuNmdoMUE?oc=5",
+          "company": "AMD",
+          "title": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzhzM0xiN3R1NWxKWlhWRDljeWd4VTZldmc0WUN0S1FPLWdITU14YkY2Z2RRaWJkMXcyaE9yQklkNzRNQ0tOdlVkTGtwTGZfdE9aemtMcjdiYWI5YnJLUU1jQVRZcFlyY05hS2F2c0dLLUgtYXpaWS1NVmFLbGwta2FUVUo5TjdMZl9mNTVSRlFLVmFSZ0cxZ2ltSzZpQQ?oc=5",
           "source": "The Motley Fool",
-          "published": "2027-01-01T09:57:02+00:00"
+          "published": "2027-01-02T09:30:02+00:00"
         },
         {
-          "company": "Marvell",
-          "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1dId3JPT2xlMFVWNFF2TkRwbEU1WEhaMlRJSTNPbndxRzB0azIycjFSa2VBYVZaRWpXaE9jYUthWGFlbllGUmZjVU9reTE4TXZEQlo5c3c4M1BHSFZrUnQ0YTdNWXphTmNuQ2Z2dHZRYzR1NTJDNFhRbGtuTGd5R0pMcVpTQWs5T29lTDJzYzM2d1lpUWpwWk03bm43VFNJX3Zz?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2027-01-01T02:30:00+00:00"
+          "company": "Intel",
+          "title": "U.S. Intel Cited Iran\u2019s Ability to Put Chemical Weapons on Missiles",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlhTZWJ0cm8wdGhibjE3UVFGVF9lNkd6RjRlSzdqNDJqWmdCZlNuRDBUSjdmN01ObVdZUGtSMVBDY3FYWjVVVUlldTRaM2lkd2I3ZEpEbVdCcm1wWVpFODdxd25rNW5yeUttNGs1M2hfeWMxNlRkdmxKWEJSUjlGR0VSaUZSQXh2cnVjOG9nT0QxOGwyelJMWWF4MnB6MlI0ZmJqajZnRHRaSkhzR0dwNFJtczhxN2s2MHphYkV2TXRVSzFfRDl2dFRNbEtPZEZ2WFl1eElHNzlfLUhOVVExTWt5SQ?oc=5",
+          "source": "WSJ",
+          "published": "2027-01-01T23:30:00+00:00"
         },
         {
-          "company": "Arista Networks",
-          "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVQ4MzZVNWZoMFY5bjdGZ0hfb1F1Tk1wdUstQWcxN05YeEwtMTdSU0c0eElFTGlRbEFlaC1IR1NTOG41UW9SUURjVkVpaTcxSWZvYWhmYUs0clgtSXR2Tnd1LXR2WFBIVUF3V1NnN1V4NWpYS3IyTV9hNnhNLU9uR0tua0lobnF4M3dPcTZLcUxPUURvYjdVLThMYWdJOGJfVWc?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-31T21:45:00+00:00"
+          "company": "Apple Silicon",
+          "title": "\u2018Who said you can\u2019t plug an eGPU into an Apple Silicon Mac?\u2019",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTZMeDJQWms3SmVnN1BvVVN0b29YMlZPOVZYWlFhemlTMHRsVW9DdTBLb0ZWSzEyN05Oa0JKa2NUdFdWYnZkWjBQMmFuUEI5d2lYZlVkODlTQTQ0RGp0SFZxQWVhR2NIeV9OUXE5Qml0TmpkR1Z3WWpObHp1V0ZuN1JEVloxc2U0cmNfbQ?oc=5",
+          "source": "The Verge",
+          "published": "2027-01-01T22:27:02+00:00"
+        },
+        {
+          "company": "AMD",
+          "title": "AMD\u2019s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT \u2014 latest Adrenalin driver reportedly leaves room for up to 192",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVk5XS21CZ0JkbGJvRTJpWThOa1hEUjFkX0JWdlNnUzZRdV9tOFR5TUpVaTBxVTZldXh1Wnk4cEY4NzdwczI3SG5QTDJER0Zlcm9DazFTYUo1NU5qWVRPRVhxMlVudHJSdW9sM3llbkpvX1hKbllaWUVQN3RJNWdRY0s0bVJqVEFpS2c4U1BvdVlBb2tLLXBkSDVmcTYwMXd4czQwa3BZazhMNWlXdFlEeXJ6UG9fOG4zUHlmckhVZ3J0VVJqM1hPaUN1TXJIcV9pQ0tnTjZxNllrMDZLcXdfZUY5MXhVOUw0aEQtSEs5RmItR2sxb2ttajZfYjF1dS1tcTJkVWJHeU9zWWFTRDkzTzF6ZUpIZVpZSFp5NXFB?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2027-01-01T19:10:18+00:00"
+        },
+        {
+          "company": "Intel",
+          "title": "Everything we expect to see at CES 2027, including the odd wildcard",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeW1sNUZySlg0Q2xXWmxBVFJzR2hjSzhtUmU2VzVfdjUzdnNUSFctdklCVnhaUXp6OUpRd3RYX3FWdUxRVWFfZXZab3kwWWVYZHhUcnFTZDBRSGZvVEk1U3VuanRkY3g5ZWdGRF9mOHB6Z3Y5VU4tMFgySnJkQ3ZtTnZlOUVWYjFnYV9YMzhCT3UzZ0dackpmeVdiaFZCYXd2WlJTN3M1WXVCeFR4N1ZlNExxZFJob2YtY3lIdWtUTUtTUE5lZ05DRWpMOGZVYU8zMmZ1X0s1bEs4dldfZ3lMeXQtbi14amQzR3U5M2hlNWxDRE9RMVNEbnpYUTBiT3c?oc=5",
+          "source": "PC Gamer",
+          "published": "2027-01-01T18:00:00+00:00"
         }
       ]
     },
     {
       "title": "Chips / Silicon",
-      "analysis": "10 stories in the last 24 hours. Most active: Groq (3), NVIDIA (3), Cerebras (3).",
+      "analysis": "8 stories in the last 24 hours. Most active: NVIDIA (3), Cerebras (2), Google TPU (2).",
       "stories": [
+        {
+          "company": "NVIDIA",
+          "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWREVHl2T0poY3YxTzNENnpWV0hLQTNMZWVydEVZTHdPOU1BQ212SHdRX2VtTG05M0g2ajVGZ1pTVmZBUGtGOTRHdGpndHRFS0l4a29UUE04Skd1U29hY29lV09yOExvcWZQWEo4LTV5WEpabXBWeUNzbjE5TS1OeWVCb3NFWnRwTmFnQVpyN2VYT010Sm5IZ2lFbWo?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-02T10:08:01+00:00"
+        },
+        {
+          "company": "Cerebras",
+          "title": "Cerebras Systems (CBRS) Stock Looks Priced At A Premium Following 15% Fall",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeTdqa0w2TGU5cGJLMFloY3VjM2FOQjV4ek9EVmdtMjA1WTN1ZThPaFNuLWFyVHFUWVN1Uk5HVE1ZcmZLOWhWZ3pnT2F3bmZmZ3p6TkNPajYxdUt0N1dIQlVvQTFPcEJDcUp6UmdnZUhUOHB3NERYWDQwRUhJLVBnVXlDZTk0djh6N3hOXzhqblBNb194VFhHajZ6YmdqSU9qd1lfeWdPaHI4anBHX0N4TmxsSGxJZWtacGkzM3VRUXNqZ3owamVSdEI4b081QlNld2dqTlVETTTSAd4BQVVfeXFMT2c2S3FveG1uaS10QllaelZxOUFnZXN4ejRzMVMtQ0tZaHFEZ1cxNHR0NnkycVhhOXhGSkNoVWpiLUFVUFN2MVdDYnZBUjVwY2xDWUk1VkZrbTZZN0czUEZIN0ZSel9QSUcxTWtrVXN3S25oMTlPTjY0NEZQUUFZeG15UURsRElaZlkzZkpNOHpHU0xmR0hNQjdqM0hUenNoUWYyNUg3MTM4UnFMWUFwYlFLaGJLTHVoMzNlRWhPdDZUUkl3eGhWWWFPdmZlN2dkc1FqQWZNM3Rxdnp6d3Bn?oc=5",
+          "source": "Simply Wall St",
+          "published": "2027-01-02T10:07:15+00:00"
+        },
+        {
+          "company": "NVIDIA",
+          "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RtbEVPLXV0VnRRbVdoVXZ6T0JTTGxLVTNKQW5hMlRNQ0tXVHZmUDdrV0F5cDB1ZVdzZk5tYngydVFwTllUUmZ6eXBHN1JXYnBPX0FlMGNJRVpUbEttMlRVb19NZ1dvTDlYR1BCWDZBYWNMa1dmLUF5S3hXNTBOSm81TGx5X1VTanlWT0h1M3FKdjFIRk03Zl9RRWJQWHRXUDAyQVFlaFk1NEVUMk9kekdEcTB2V3VtcVJQUkVPM1BscUtO?oc=5",
+          "source": "The Motley Fool",
+          "published": "2027-01-02T03:00:00+00:00"
+        },
+        {
+          "company": "Google TPU",
+          "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims \u2014 the green team slid slightly but still provided over 62% of AI compute",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOclE0VkI2TXBMZEZvMTNpeW1DVnRucVMzZ0htR2VYR3VpR2xkTnFZR3BQZWM1RzRLRUtnbFM5cU9KTS1IUGJTcEdSWkNaY2dqQWd4QlNhT29NVDZyNG41X2pKRmhWZzZoWF9LOGhIU1FLaGUyZTZpRUZYaVZUZGVSbVkwUmx4TkJ3a0ZWWC1xdm9yNDRHVmlJVHlHMFo4a2hZb1Q1bU1UVnB2ZjNOWWZXY1RwdkhKNDlBcHcxMmZsNHdfNkxaWDNPQld0Y3A5SXFvZTBiZENDUzNxVjRRS1d6aWhMX1dUTDZVbnZ6T1IxT2dLbF9qTVBBbTVNUEVNWlFGQzd4eER4eV9oUU1Ra2hpa2dkNmtkMXFNaUFkYVF6Wk9vUDB3c0h6dFowbHdHRm5XMXNWYmo5OWxidjNpemdiZmdiSXk0SzhOYnQzYTNmQVlOLXJSaERnYl9qclpwTU8zWnBBdXRuUjBhcTdoMEI3clNIanVibGM?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2027-01-01T15:00:00+00:00"
+        },
         {
           "company": "Groq",
           "title": "Groq fights to toss suit over $17B Nvidia licensing deal",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelN4akpCcDFrQWQwZU5IeF80T25JYVkyVnhlVGt4c0g0cXhGc3daeW1SRGl6ZkF6NFZfVFJ3V0dXRElBNjd2VEJIdlBfOUlCMDd2UUtTM2o5SGpGbHI3SnI0UmVOMWZYU2hvOF9TWHlVZXF2X0JOMEt0ZThBZF9hVXV0MVF6Z294NmIxYkZId09QcXc?oc=5",
           "source": "Dealroom",
           "published": "2027-01-01T13:04:05+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Critical Minerals & Raw Materials",
+      "analysis": "7 stories in the last 24 hours. Most active: MP Materials (2), Lynas Rare Earths, Cameco.",
+      "stories": [
+        {
+          "company": "Lynas Rare Earths",
+          "title": "Automotive Rare Earths Beyond Magnets: Supply Risks",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Yl9oZU5XcmJXM01naDYwbVB6U01GWW8xU3BzdXhtSmJjdWRaNDhxekV4Q1BjalY0a3dyNHVULXZ5cEdtVUpOakpfNHF6MVd1ZzFxS0lVTzUycmVlQ0lZYnF4bG5hVEtSR1F3NWM5bHhFNmFCNDVxdUxkTVM2Zm8?oc=5",
+          "source": "Rare Earth Exchanges",
+          "published": "2027-01-01T22:02:52+00:00"
         },
         {
-          "company": "NVIDIA",
-          "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2027-01-01T13:00:17+00:00"
+          "company": "Cameco",
+          "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjFoQWVrcElSbHVrTUFLR0tWZk9jVm9KLTRxZUFscTJLVzVfV3QtWnI4cjJhRENZNWpKSjRvSzhTWkF4S0ZieVRMb1FzMXZFS3pCSXlxRU9OUTlGRkxJWXdzVVpaaFN6MzRFWWxscV9QNkFzVS1GTDZjVTVXQWR5YnBTWHY5bmdMQjBGeGU3aVl4QWVDUEE5SFRzVUJYZTRZODdKclhyTmgzdllPRUFRRmhPT2I3ZEpad1piUU9SZjIzR0pPa1J2ZWxSN3hZam5JbUVKcmhkblU?oc=5",
+          "source": "The Motley Fool",
+          "published": "2027-01-01T18:45:01+00:00"
         },
         {
-          "company": "NVIDIA",
-          "title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5",
-          "source": "Fortune",
-          "published": "2027-01-01T12:58:00+00:00"
-        },
-        {
-          "company": "Google TPU",
-          "title": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
-          "source": "shattered.io",
-          "published": "2027-01-01T10:00:00+00:00"
-        },
-        {
-          "company": "NVIDIA",
-          "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
+          "company": "MP Materials",
+          "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3B6bWk0eHlNQTF3VXRWcWZxNWZpV1pqWkt4SU5WNTRVVEhObnVzcE1FRVY5YnZHSEVLNmg5NW1SLTRyVHB0R29Oa0tCc2QzX1NBMEtaWkt6ZkZ0NUV5NEt5MDZPY1A5QW1TdlRUMXludWhkLVIxc0I1RHV0LV9ZellQY2gyWXlWTXg5SE54dFI?oc=5",
           "source": "Yahoo Finance",
-          "published": "2026-12-31T22:53:01+00:00"
+          "published": "2027-01-01T17:08:58+00:00"
+        },
+        {
+          "company": "Freeport-McMoRan",
+          "title": "Stocks to Watch Recap: Freeport-McMoRan, Strategy, ExxonMobil",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanNOV3AwNTMwVmx0OGZ3cmYyQTZvdUpVVGhhQ0VYY1VVTzNKMVp6MmxuY2ZOUVhwcllkWExWa1dnS24xYm5LMmNlVmVNNzMtdWxlMHJIME4tWXA2cjdhX3diT0VwOUdla2o5QjRyWnhOejQ2emdOZGQ4SVpSallFWktsTXRCZFFsNUFYaHd1QWhBbWpReUN2OXdBMEc4VTROLUFJc1lHZ0xRNVVNR3Y4ZS1ReUpxMFU5OUxBZ3VycHA2TVBnbEJVNmN0eGtHUGRBd2RnM3R6TklUajhEZS1OQjUwS2dfaklYaGRaNmVoQXY?oc=5",
+          "source": "WSJ",
+          "published": "2027-01-01T16:27:15+00:00"
+        },
+        {
+          "company": "MP Materials",
+          "title": "If You\u2019d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You\u2019d Have $21,300 Today. Here\u2019s What\u2019s Next.",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUU9FeE83TDBCY2xPT0llOEFfcTdFTzBDdWRUZGg0dlBkNlloQzhhR1hicU5kYkZDb0FGWWs2TkhTYXhYRTJ0U3c5Mllwbmk0aHQyQ2J1NVpvRXJUZWFpTnlwUUhqaXJNWDBjY056Yk5hMGZTOXRpQ2NOVldJUEtNTTBzYTh1NDVkaUNCeFRYV04?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-01T14:20:02+00:00"
+        }
+      ]
+    },
+    {
+      "title": "AI-Native IDEs & Coding Tools",
+      "analysis": "6 stories in the last 24 hours. Most active: Cognition (Devin) (2), GitHub Copilot (2), Cursor (SpaceX).",
+      "stories": [
+        {
+          "company": "Cognition (Devin)",
+          "title": "Cognition puts a 30-day Devin freebie under the tree for ChatGPT users",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE84TVAwRm12aTRpbnZUUDlhVEdOdUhWM3FGOWhnZ0VQVFRsbDlaOGJxdGJSUU1GNGo5eGZvSnN1Ni10dw?oc=5",
+          "source": "Digg",
+          "published": "2027-01-02T11:59:48+00:00"
+        },
+        {
+          "company": "GitHub Copilot",
+          "title": "Is Microsoft Copilot Free? Free vs. Paid Microsoft 365 and Work Plans",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3FtYWN6bFRlcGd4bV82Q1k5Ymk4QWVlMXl3S1NCUk83XzRJQkNOM1NEVVZTWXhKN3JrbUxJb05jczUtS3BQcWxmTVd6VW5hUWx6dG1Ud0dUOVVzUnpQdkw4bjZrSGRGdzJMVFdpalJoTEhadVYydThzb040UG1KRWpQNG5LbndkOUR0WTM5RnZZbFFSNmpCR05rdjk1LXFfM0ZMS0t2VkM?oc=5",
+          "source": "Windows Forum",
+          "published": "2027-01-02T11:12:04+00:00"
+        },
+        {
+          "company": "GitHub Copilot",
+          "title": "AI can build almost any app now: Microsoft developer says engg skills losing value",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ19ZbnJuSEZIM0pGeVVpTHBTRURELW9yTzQyakMyMUJIX1VaU0lCaG12Y0xQX195NzBtVXlLXzhqRlRTYW16bElrd19ldk5JUDgyNjY1UnR1Mi1zMHpnaEFneUg4N3QxRkZDb3Rpd01Nb0lNc2xhUXRoaFg0T2tRRmhRbjdNOEVqUFBDTzRodzNzeWFwR2NBdXZDalJ3OUxzbnUtSGcwOGgwUk80cXo1TEFxUHFWaHFUTm5Zc2d6WGFUbzRUbThjY1Y5bm1zYkFCcjZ6MWVpQnVEMWfSAeABQVVfeXFMTlRMbmxrelliMjQxYXF1aVZiemJkMVJZazBDU2lBRm1HVHltZVV1ZlZlcTYtMFNaTnlrZnhCb0dlSG5mMGtxdWdmU0FlbVBVSGlfZG9UeHZsOHZ6Uml2QWRLdFBBbGtQR2ZfSWtnSkF5UjBLcGdpeXk0YnlpUXE5MkxpaXB3THNlZEhZYklYMmdfZGNXWjZBWGR4YWdsZkpBSXB3LVFGTFlJMzg5WkpRRUN4RFdLNmM5R3R0Q1BEYTN0dGdpd2NkQ2NVVlF4bV9MM0cwejhJa0NRVlBSTjNOTW8?oc=5",
+          "source": "India Today",
+          "published": "2027-01-02T09:59:59+00:00"
+        },
+        {
+          "company": "Cognition (Devin)",
+          "title": "Cognition's Jeff Wang: laptop agents will be gone within a year",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWVqNWppRlZnQm1iTVU0VE02dDZ0YUFMQlM4UjBWLTU3UUJULTRsUlNrSm15LU1MY2d0LVgxYWdNZFA5bm5qWUtfMFdlc204Ykp5S0dMdmgyWWtYUkVKTWJFREVDRkFxZmM3cFFGaEN2Z3EzN21JbzZ0SUpLMkdGalZndTh3Vm4tLXZOVTl2bGc1WmVIQnBBLWFJZHE?oc=5",
+          "source": "Dealroom",
+          "published": "2027-01-02T02:48:50+00:00"
+        },
+        {
+          "company": "Cursor (SpaceX)",
+          "title": "SpaceX Bundles Grok, X, And Cursor Into New Subscription Tiers",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWs4WEJ5SFRFdU5JMmktT0VTbVh5WWh5d05ZR2lCNWVraElLS0VvRmNXMkwwa2l0N2Y1RkJiNjU2YkgyVXM3a1VlczR1WFY5NXBhUWUweGZTZjB1d2NjTnJJOEJzVTBFekhNVTAwNnhJM3pIMU11eGtNeE5KUmttTW5TbFdmLThPalNReTVfaWFmOW1ERm1CcXZjM3lVdU9pWGZ5RTE5RTZ1OEJpVVJfSVltY3hGVzVHbXUxbWoyaWJ0VEk?oc=5",
+          "source": "Stocktwits",
+          "published": "2027-01-01T15:46:28+00:00"
         }
       ]
     },
     {
       "title": "Datacenter Builders & Operators",
-      "analysis": "9 stories in the last 24 hours. Most active: Switch (4), Vantage Data Centers (2), Equinix (2).",
+      "analysis": "6 stories in the last 24 hours. Most active: Equinix (2), Switch (2), Applied Digital.",
       "stories": [
         {
+          "company": "Equinix",
+          "title": "Equinix (EQIX) Stock Could Be 37% Undervalued As Debt Funding Looms",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmhDbGVSbTNaMVFaaWoyNTF4aWJuVTlQZm5RS3BFb2RENF9GVmtVX2s0TkwxM2RVTHZsVzRTZDYyWU00Nk43dUV3WUpwM1FwTlJfQ1lnRXViZUowWHVQTkxCRzRWLTVoeUhYVmp1REM0NmpOc0djSElkaHk4ai0yOWxabmxHSGpVZmo1UEZzdXNTM3ZBSTRCM2dPQW1PeFJpSFBGTEJ4MUM5bkhBb2ppVU5LOC1WWFltTjJTbmlQMl9pTEFwOEVkaNIBzgFBVV95cUxQRU1WQ2RBaWVJa244SFlXZHYwcWd2N3ZMaTlPdkRmUXp5aTAyN193Z2U4VWx0OC1DMnVLVTMxdEVaWXhtLVBRbHJLcjRvU2xvNEhJZkNVVW5pWEs4T1lhOUJCR0NtRmM0amU5bFhNNkE5YUtTb1ZEUHMzdS11eTNjRm5Gam1GT3NFSldLODRDaWxSdnJXejVUSVZXWm44emJaeElfdDAwb2JycGk5eWV2WFRnQ2wzMmNPbUU1WWJCNkgzZzBmbndjVGJHT1A5UQ?oc=5",
+          "source": "Simply Wall St",
+          "published": "2027-01-02T10:07:36+00:00"
+        },
+        {
           "company": "Switch",
-          "title": "Nintendo Switch 2 Overclocking Pushes CPU to 1702 MHz, GPU to 1389 MHz, Running Grand Theft Auto IV at 1440p and Demon\u2019s Souls at 1080p@60 FPS",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzI5M1ByUmJCWm1GUk9ZU2dpOWJPN2VYUUV1UEdLS0tIY0V4SXdLNk4xUmt2WjhzdDh4eVNUaWtaRHIzUjlnU1JxQmdLMWFycGdCU3A1V0dNdC10Y3l4TkZ5VlRxa0xNUlRwRzhaTUx5bDhqVk80cjlKd3NsVVhNbkJlVTJTWTBpcXBsaWlxQ09IZXpKeE5KaEJWVWtpbTJkeklPekVXVGlhbUl1QlI00gG0AUFVX3lxTE1xM0RIRFQ0ZVpmU2xzQVdYTkZNOWx3UmFSc1ZvMDE4d2hyOGRqVXFyRFRwNW43WncxN2pPU082VWtySUZwd1JORVFQR2ZITTZSU3ZGVjZXaHJ4ZDY1eW13SE9MOVZHZFlmSWN4T2t5UUtjOUdDSDdpVmdsSS1QWFFQcnpkTkNxMHo1S3hkeUZ3akpHeXlKSnpORzBxbUJnWVhGal9nNk0xU0RrZm10b29pTmhEOA?oc=5",
-          "source": "Wccftech",
-          "published": "2027-01-01T11:25:24+00:00"
+          "title": "Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGJ0X05TQ2dHNmVPWFNQcjNoTUZsZ3pCbUxQenZPWTAzNGtDc1RWT19lOUJoWkR6Ynl6RHBWRzZyMlZGZzJhVm9qXzktaEFhNmNRREYwRXc1ZnlNc1U5Q2w0QmhYSDdRcUdkSjRFUkJmNGZEaHJ3dklUNkNHclpyeTRmbXdFaWhpeVJrYVRCaFhSWEhTZVVkbGlzbFMtMy1EMmVPa3hveng5Yk1MOEZheW1tRUQ?oc=5",
+          "source": "Nintendo Life",
+          "published": "2027-01-02T07:28:09+00:00"
         },
         {
           "company": "Applied Digital",
-          "title": "Applied Digital (APLD) Will Report Q2 Earnings on January 7 \u2014 Options Traders Price in a 15% Move",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSW1LcXFwQkhDVlh6Tl9NT3QxUnh2dUNVWlI2UGFmaUdFSTViYjB4bUNaTnpjRmp2dHJFdGZzRXNESGFiZFhZVWhQYWloOHAyZWZScEhWUFo1UGZGeVYwMFNYZjVTaGRJajQ5dW1lT1NURjhpam9qQkFSOGktX1R0RHRaS0xEZHRSenUwQllCV1VXb05mVlZoWnRqZWtYQ3hyQk93eTJyWHJqRjJsX1ZiQ2twajNhRmdBM2c?oc=5",
-          "source": "TipRanks",
-          "published": "2027-01-01T11:16:51+00:00"
-        },
-        {
-          "company": "Vantage Data Centers",
-          "title": "Neighbors file class action lawsuit against Virginia data center",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
-          "source": "NBC4 Washington",
-          "published": "2027-01-01T04:02:16+00:00"
+          "title": "Applied Digital's (NASDAQ: APLD) January Earnings Report Will Define Whether AI Data Center Bet Pays Off",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2pGUTRQRGdONDA0cS1SbmhjYUpmcGFDbmFyMXZab1JrLVYtdURIOFBremxydG9lYU1BSnZMNlQwRHk0QzItNXZNS2RUQnBPNE9JTzNNMGViRmVldmU0UnBZMGNyOFYtSWE0dnAtaWE5c3NOU2hzdHNuQjBONkRsVk5Vc1k5Z21mRXRwTEhxdkVsOWFDTVhXZ3NWRU81Z2tIRV9GSmRJN2JJNXprMjZZQWxwQUg1My1IOWgzamktQkh6MXM4Q3g2eG9HR18ySnVxanBDUE1DeS1mRmV0dEw3WVVyWQ?oc=5",
+          "source": "Foreign Policy Journal",
+          "published": "2027-01-02T01:44:00+00:00"
         },
         {
           "company": "Equinix",
-          "title": "Equinix (EQIX) Falls 1.5%, GF Value Says Overvalued",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORURVcENCTmNMS3NlaGE3MHloYXRRcGFqaHlCVjZMWDFYLXJDZENpZERPRFNDOEhjMk9VdFR3ODhaYzk3S2lXM0dPNnZ3cVo3MTFBY0trTTkzT2VTZTVnY19QYkVCVVpUZ3Zqb0RCMkJTdGpXNVhEMWluekhiSzBwSVdWdFdBLXl4ZU9VM2tn?oc=5",
-          "source": "GuruFocus",
-          "published": "2027-01-01T01:31:17+00:00"
+          "title": "Dallas still hasn't decided how to deal with data centers amid zoning reform",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdG15T21tcTRnbG11b1dvZW9rbmE4MHdrbDF2UWJvN1hBbFhiYllPbGRNb2d3S0NIUVdwUDVHamZHaTl6M09EdjFzYmk5WXdaTXIyNGkyeEdKSldqdVpsd2p0V2JleEU5dzVpLWloVVM1QWZPemF6U2paQmhsVmRPZVpHRzJkYjNFMkVjQXZyLVN6REt0QmlzUUxpUlVHcHRHc1BRRDI0dVVuVDhUbjV3UlFTNENFWjg?oc=5",
+          "source": "Dallas News",
+          "published": "2027-01-01T17:05:26+00:00"
         },
         {
-          "company": "Equinix",
-          "title": "Equinix (EQIX) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakxBQ2xDaTFDVHFEQnY4cnVDcEg5TUhqeHQzLWVTdlZwWEVlc0JGcVo3eUxZcUtZeGppLUJ1YW5ERFNIWDUzZ29IT2h0R2w0SS1ZZmxqVDNiN2VNSUdjbzN5UW9GXzRJb1FaS0xpMjBHUHI1aG9Vd2EydTlubUpfVW13Vm4wbVNLcVNLaUpwMVV5NF9EVXBveHo3Tzg?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-31T22:15:03+00:00"
+          "company": "Switch",
+          "title": "PM Studios attributes Nintendo Switch to company's growth, vows to always release Switch 2 games on full cartridges",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX0NYWEQ4OVNEb1NVQTJNVzh0QUdIMjJhc0JTOXlVcEd4VnNla243azB3SnhJcW40b25lR0ZsV2o0Qld2NVVuUVpzT1FHVUNOQkxGenoyUEhVZmpHcVluT2JtdEYxUTk1Y1R1T3Q4VTcwdFNLSEVtZklEU1UtLW5pT0R3MXJ5bzNtdy1ZTDZqdk5kVkQwSzRSQTNuTTdmTXJJczB6aGo1cnhqTjJ5SFdVZEFyZDJiSTJBbjJXcTctR2lyZW5lYk5KSFl3X2l1Mlh3dGZsQm9pTQ?oc=5",
+          "source": "Nintendo Everything",
+          "published": "2027-01-01T14:09:12+00:00"
         }
       ]
     },
     {
-      "title": "Foundation Model Providers",
-      "analysis": "8 stories in the last 24 hours. Most active: Anthropic (3), xAI (SpaceXAI) (3), Google DeepMind.",
+      "title": "Quantum Computing (Adjacent)",
+      "analysis": "5 stories in the last 24 hours. Most active: IonQ (2), Quantinuum, D-Wave.",
       "stories": [
         {
-          "company": "Anthropic",
-          "title": "Days after getting caught, Anthropic pulls the plug on Claude\u2019s secret system checks",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXlmU2ZIOGRkNmdnbWhpMkplczVHMkFPdWU4S01nV1RvMEg1czF1eGdpcnF4NTNZUGFHM1l5MVZ6NUM2SWxueV9VdTdZT3JwNEdrclRfcHRVdG5vU2NqQ2lyLUwwUE9CWll2Q1hxMzRjRTNpODNGaDdib1lLbzZXUEJRaXRrQ1M2aWhTUWpSUHlYV0NFREZz?oc=5",
-          "source": "Yahoo Tech",
-          "published": "2027-01-01T12:44:56+00:00"
+          "company": "Quantinuum",
+          "title": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjlFeS1SMW50UHB6aTI2eXlkNmM2TlZ0cjgxQllFLTRMUTloQzZyVV9ZWGVUZUUyaEFjMjZfV0NXZ3B6MGUtQkZsMEs1YnJyeGtPa1c4Y1AtUGphMFFzVFl1UGZuRzFNTE1oNERsejJnMFlSbTRqUDVMUldsWVU0WEhybnF5Wk0tcGFENEttWDVzdFZpNWxvV19lR2hDWVE?oc=5",
+          "source": "Nasdaq",
+          "published": "2027-01-02T01:24:00+00:00"
         },
         {
-          "company": "Anthropic",
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
-          "source": "CNBC",
-          "published": "2027-01-01T11:00:01+00:00"
+          "company": "D-Wave",
+          "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actu",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSFd3bDF6UlJ4Yk9HTXRpR3VVM29IY25vcEZIb3lVVXNVZ1NDdHdaM2wzN081SWJ0ZzZEN3UyRXJFeVAyR001WG5mX0R0UHFlNUl2MlctVUVaemtWYjRwUlAwS3lzTjZDbFZvYm12aXhva0V5NVdMbHU1YUtGcFkzaFR3NWpUQ2s4LTBGenhzTFlINjZjUjdiMi1fdERqMnFfMWRtTUU2dVppSHZpTWoxZW95NWNwa2J3ZFJTNlVPbUtsbUFVMW1vcWhpUldOWFNMdXowNHhER2Z4MmVaZnhNVmtwTmNzM01hWmFYaVZVcDZISE5QU25XNW9wZVd0S1U?oc=5",
+          "source": "Benzinga",
+          "published": "2027-01-02T00:01:06+00:00"
         },
         {
-          "company": "Anthropic",
-          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
-          "source": "The Hacker News",
-          "published": "2027-01-01T10:32:00+00:00"
+          "company": "IonQ",
+          "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM0w4cllOaUYyRjdmQ2psOTIyRTR4dzVjSU1xYk1KQ1BYRmUxdHNweGVaOGRrdVBpY1pHMlR2WmdpUHE3UElHbWducG1pZmJZazFHel8ydk0xYU1SaWVrNEZ1czd5aGZpMnV1VDRlX0Y1cGcyUFdQX1U5TGRBbVpqNjRQbUFicnlfRzlIaHZVOHJweGNzaXlabXVuZHNfQQ?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-01T21:35:01+00:00"
         },
         {
-          "company": "xAI (SpaceXAI)",
-          "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
-          "source": "Nacionale",
-          "published": "2027-01-01T02:30:00+00:00"
+          "company": "IonQ",
+          "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0JOSlpaUm5xeU9KdmQ0cHVrS0Zza1IzOUozQS1KX1R1V3NMVjRuMGRiRHd2NUxTa0hDUjEtdmV1N2d6YUE3eXRlVVVxWFplMlBmUm1qM1FQQmJIc19iMHpYN0pGcEJyY1YtelY5a1VZWDlvUDZ3Qm8zMU9YMkpTV0JmaVNZMjdWNDdjaW91MVN3bnNWQVJSbmpFVE0xT1c3MS00X1VERQ?oc=5",
+          "source": "The Motley Fool",
+          "published": "2027-01-01T19:30:02+00:00"
         },
         {
-          "company": "Google DeepMind",
-          "title": "DeepMind just built AI tools that reroute power grid bottlenecks",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
-          "source": "TechRadar",
-          "published": "2027-01-01T00:20:00+00:00"
+          "company": "IBM Quantum",
+          "title": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdUpsYkwtWXI0UEJIdXhWYVdUUkVCa0NuZzlRRzQxT19sZ21qRG5IQ1d0NUtYaGhsbTE1SEkxdzJKRmNuc2F3ZFdCY3FXdkFIU2FfaVdtR1VyNGhmaWJFcmE5X1VfSmJuUjF2NXQzOVJLR19k?oc=5",
+          "source": "Quantum Zeitgeist",
+          "published": "2027-01-01T13:49:58+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Power & Energy",
+      "analysis": "4 stories in the last 24 hours. Most active: Rolls-Royce (2), Brookfield Renewable, Bloom Energy.",
+      "stories": [
+        {
+          "company": "Rolls-Royce",
+          "title": "Flashy Rolls-Royce Cullinan on 26-Inch Wheels Doesn\u2019t Know What Subtlety Is \u2013 Rendering",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUNzSTVpa3RQN0xUa015LUxDcW90Vnk0eTMwR3dLQXBrWlZycGpMSkdsX1NfeEhQTktXTGR2dTlQT2hyUXA4Q3Fva2hlUDVhMmRueUk5U1NFVXNfZTg2amIyUjVNZC1pWmZMZU44WnowbzI2TG1Gdk1BMW80UmFMdV85OWxzekdjUnRYeTB0dlktaXJEZkNWOFNrcVJ2cVM5OTFPemt2ZEFGdVpESUc3MWU0VF92eGJNNWZnRk5NM3ljMDBpN1NZQ2twcw?oc=5",
+          "source": "autoevolution",
+          "published": "2027-01-02T12:29:29+00:00"
+        },
+        {
+          "company": "Brookfield Renewable",
+          "title": "Other investing cash flow items (total) of Brookfield Renewable Partners Inc. Class A \u2013 TSX:BEP",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVBXajgxRU0tZ0pTZkFubWc1WXlkOGVOYmNLUHJMeTNhejJkTDI3SlFhY2dad0dUS1k2d2lmYkY4d2JqZFZmbnE4UkVWUFB4b3FsaXhfNk9RZ0xkVjl4bGNMcGZfdGNkUFFQTU80SFpUWC1GMWdjUW5NbVBTVjBodXltYVk0b2x0dENuUWwyZnN2Um5FaDNUaHdmb1hsNmwtYktaMW93?oc=5",
+          "source": "TradingView",
+          "published": "2027-01-02T03:10:46+00:00"
+        },
+        {
+          "company": "Bloom Energy",
+          "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJ2UFJvbl9EUk9ZTGVib1RkaXF1RmhEalU3U1ZzWkt0WHY5R21GYnV4NndMRHZyanZMajA2d0wwTzEwU3dQbHA4M2dWczRjbTZ1YXQxSlpFLThNaHFWbm9TMjNZbzRwQUJ1a05KTFNEY01VNks3Vk1qMGZwam92Qk5ab0s3ZEk0TGYybmZjazlyYTZjMkhTS3BzcE9GNmY1VVhR?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-01T18:07:06+00:00"
+        },
+        {
+          "company": "Rolls-Royce",
+          "title": "Will Rolls-Royce shares rise 28.5% in 2027?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWpPemgyc1dMa3E5eDRfVUNURlVfY0ZfOC1HSEZ1bHpPS0IzaWExTDNDV2FnV2Q2U3k0bkFUZEFZSzlVWWdUV1NoUTBXcEhUUFRWako5NTl4bHp5bGNNZElHSXpONWFHZHRqVU53Z2dzWHlIVnhXbXpiVDFiQVEteg?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "2027-01-01T09:07:54+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Data Pipelines / ETL",
+      "analysis": "4 stories in the last 24 hours. Most active: Snowflake (3), Databricks.",
+      "stories": [
+        {
+          "company": "Snowflake",
+          "title": "Swarovski Is Selling Snowflake Earrings That Add a Delicate, Sparkling Touch to Winter Outfits",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNem1WWG1CMDU4Ri1vUjE0bWtORHBBcklQYXJZUVlqZFBWTk1pQ2VfekVfN285a1RiNmlZQlJCaE4tUk5Gd0M3eTNWRFI5dEdvOC1ndFVpMWZack01UXBsN0NQa21VdWRtLVhFV0FfZ2lYZ2ZkcWctdXl2Zk9IOXE1ZE5JVWNKTFNtdV9ucWVUSFQ?oc=5",
+          "source": "Parade Magazine",
+          "published": "2027-01-02T08:30:00+00:00"
+        },
+        {
+          "company": "Snowflake",
+          "title": "Snowflake (SNOW) Up 10.3% Since Last Earnings Report: Can It Continue?",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEo2TEdyWHdOTTJnWC1Wb0ZlR3FZamdGVy0tYjlwRGU3cEZFazBYS19saHpyRy13QXdZZ19PVE5xdFhTTXh4RUhueU1YcExzem02Qjhpd1hZOTJvSVFmSEZMOXFOaVJTNlJhS2xQUmVacGotNWJ2bGRidHc4Sm1JcFJ0cGRIdkRYQUdvSFFiN2xvT1Va?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-01T15:30:04+00:00"
+        },
+        {
+          "company": "Databricks",
+          "title": "Etihad Airways partners with Databricks to accelerate AI adoption across airline operations",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZUpoVFZ4SGwzd0FKNTBKVmR0RFVvNXFsR19pY2tQR21KblBiSWo0bXRpbkFJUFVRWURLVEN6SFh2Q05VUlBJcElHTFppQWg0MXc2cXBfdWFvaDRTUWFsRGhFZWdNMDNTbVRNdVI4dUU0WV9QanhVRFZTTTlTOHRtS0VxTGpaam9nMDVZZGVNenlHaldqRm5YVnpVZnRnWDVfQXRRcWZiaEFPZ1ZHY1gyTjNTS0FSM1F4OUVqVjJHb0dqZ2JPazgwVU5tei1VeFA1WThLdTVB?oc=5",
+          "source": "Apex Future Travel Experience",
+          "published": "2027-01-01T15:00:37+00:00"
+        },
+        {
+          "company": "Snowflake",
+          "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover\u2014The \"Safe\" Giant Might Crack First",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmZUdU8tdmZjM2l5eTVaYUNLeHhSU296aFhYVE9yNlNMcmo5alBwWm5sNDk0b3BuRjF1WXpoQzlmem9lS3JFM0tpTTdhbmwwSlFjbHZMOUs4TVBqY1FKeTNXMnF5bjZtTFBLNDRidXk3UEZhSHRHcmg0YkJsczdleVlrZzVYYUFZX2ZZS3F5NlNHY0RFN3dBYnY4NUxseDdkRXdrNzFSelVkQm5fSklBN3pHSDF4bFE3U1VZbEN6M0txNEJzT19Sby1fNVEtb3E3UkZ4aS1R?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2027-01-01T13:45:00+00:00"
         }
       ]
     },
     {
       "title": "Memory (HBM & DRAM)",
-      "analysis": "8 stories in the last 24 hours. Most active: Samsung (3), Micron (3), SK Hynix (2).",
+      "analysis": "4 stories in the last 24 hours. Most active: Samsung (3), SK Hynix.",
       "stories": [
         {
           "company": "Samsung",
-          "title": "How to use your Samsung phone as a Wi-Fi extender without using mobile data",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkxGeDQtckZIWDRNWU9RZmE2RmkyOTdhdEM5RllEMUhTTjAtS3FEdVN3RUlBVW5RQUJ6QmlkMDEyTGxqS09WdjZ1R2V3WXJNVFhCWEhlbFlGeWxEeTFrRTB5V3o4S2tZZzhaMVNmSjVpYkVsRk1WTGhmeVlFcmxidGlpNUdsRUhHUmtySkdvaVRMRjctYmNuZEZvb3pScHd4R1VNbg?oc=5",
-          "source": "MakeUseOf",
-          "published": "2027-01-01T12:30:20+00:00"
-        },
-        {
-          "company": "Micron",
-          "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzcza0lkMngtZ2k2UXF1NkNmd1lIdzh4TUlDZVRiM1hoQTFnaVAxWkI1c1U3ekk3SnpZb0hROUlaTHQ4cjRpVHZpUHBUT0VtQmdLNC1jX2F3enZma2xLcHMtdlEzQU1obHBqNWNwWHR6VzJrR1U1di1DY3AzaV8wWWJGeWRjS28xRE41Tml6S0QwNVJHdmttWDBXVlpFZktWZ1pZbnUxdmdGTFZJLVpUVk1n?oc=5",
-          "source": "Nasdaq",
-          "published": "2027-01-01T11:11:00+00:00"
-        },
-        {
-          "company": "Samsung",
-          "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVpJWXB4TlBNWjV4WXBuaHNkcXUtUlMzYzhpUUNpQUVnYnlkSUVSN2xVTHFFZ0l2SkFQM2dvWEdMMGRKTjBQTEI0MFh3NXJCVUdkdGdQck9hRE9XellIOTNEUldTS3QzbU5ockJvdnF6Y3JrM01DLXh2LW5EMXRxNnZB?oc=5",
+          "title": "Check out dummy units of the Samsung Galaxy S27 Ultra and Galaxy S27 Pro",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEJ3M1NmRm1jb0JnVzZKNGJteG5NcHdScVlZbnJERE1VNlZ4bnRuNE9YWVp2SXYzWVZVdUo1X01mNUt2eVlxM2MzVFZDNzFfandab18zeFliVHNnY1lpRGNaZWNVOUtuLW1HUDlpdUZyR19MUHFjSEd5TE1weUpEcGx2OW1ReDZ6SUhkal81TjFMMklSUDJQX3dDcnJaNmRCN2hkdlN1Zw?oc=5",
           "source": "PhoneArena",
-          "published": "2026-12-31T23:15:42+00:00"
+          "published": "2027-01-01T22:22:13+00:00"
         },
         {
           "company": "Samsung",
-          "title": "Samsung's SmartTag 3 4-pack hits its lowest price yet at $84.44",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVZHVFdYSHRVUXNVdmFRUXQ4RGJoODVOWUwzYXFBQ1R3MXRYcmxpcHhheEkwOGJYX3R5WWk1dnljNi1oVTBfVTRBaE5SVDg5eDdEY0tKcGZpbEMtOEJZS0tKY1VnREJRQmk3a01fME1WZlpGVjhUMG15dEtrVVdabG9LR3lBUmVOa1M5Y25teFoxdnlZclg1dWZ1OA?oc=5",
-          "source": "Android Police",
-          "published": "2026-12-31T22:47:39+00:00"
+          "title": "Samsung takes aim at a $2,913 problem facing American families",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51WnVCRTJFcm9tYlRlNzV6M2gtN3dQWFYwcTJxb1I3aHlwbUFWMjRob1dNekNiMGt2RmdqSnFNMXp4WW1QcGg3Q3BCTlY5Y0owRldRVUZUbVdtTnNsb3VSWV9BUEFVcmJROVpid1BnZ01VZ0VhclBjLQ?oc=5",
+          "source": "TheStreet",
+          "published": "2027-01-01T20:33:00+00:00"
         },
         {
-          "company": "Micron",
-          "title": "Micron Is Staring Down Its Longest Losing Streak of 2026 While Analysts Defend It\u2014I\u2019m Buying",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVVMTzQtX19mM1p4R3dhQzdxM1MwTkFwVU9nM3lKVjhVTVFDcDh4eEliQUVraE1KOVpLNkk5LXNkSEVLTjBFNW1hdUJ2MnBzTnlVc0U0ZG1DYm0tSG1CWWpnYmRBQ2FxSEJSd1RMY3Y5c0xxV3BwN3lFMGVMYUdjRWUxMDB3U2w3OXVCZkREbGhud3RuOThyYlZfbW0xMzIz?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-31T15:29:16+00:00"
-        }
-      ]
-    },
-    {
-      "title": "CPUs & Host Processors",
-      "analysis": "8 stories in the last 24 hours. Most active: AMD (4), Intel (3), Apple Silicon.",
-      "stories": [
-        {
-          "company": "Apple Silicon",
-          "title": "Apple silicon speed test: Every iPhone, iPad, and Mac processor compared",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxKSUdnRFNmWmxWNW1GcW9oT2FlZ1o3LWRTMFVVQXFwQkU1U3JzNmtPSlMtVWI1TTZHbW9vZkpKOVE1WXhNNFAwZTd4Q2xlOG1ZTEZMRFBKX2RsMDF2TnhPNXJsTEJXdC16LW05YmRyZ3ZuRmM5NkRIQmJZd21QWWk4TFZ3NFZfcmpKQkF1NjhNODJoOW5tWVZLSDJyUQ?oc=5",
-          "source": "Macworld",
-          "published": "2027-01-01T11:31:37+00:00"
+          "company": "Samsung",
+          "title": "Exclusive: First Look at One UI on Samsung\u2019s Upcoming Android Laptop",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11ejBXajRma1ZfclR4V1VfSTJTb09pa2NYRWhpSDZtUHBfNlFYY3lsT1RESTFhcDVNR3pkcC14dHpPaThMNEFhcl9xd3FkVGhDalV2QW5IdGFMZi14NVhDZnZxakFCcGdtUFhidFJIS0ZFTnB0Z3pDUDJkbw?oc=5",
+          "source": "SammyGuru",
+          "published": "2027-01-01T16:27:07+00:00"
         },
         {
-          "company": "AMD",
-          "title": "AMD\u2019s Next-Gen RDNA 5 GPUs Spotted With 192 CUs, 3x More Than RDNA 4, While Medusa iGPUs Carry Up To 8 CUs In GFX117X Family",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFVaejB4eS0xSHFnTmh4azE5ckp2S3hUbkNzTEpiU092Ri1oOGpKNTJmbGRYaWhMQUxnUUVZOUNJLVEwSEx1TkJvYjJsX1VpN1pWdXFHd2l5M1h3T05MczhIdHNGX0JGZEQ1RGtpc3dvLU05N010ME1TbE9QUzRVTmdmRnF1T2Yxa3fSAY8BQVVfeXFMTmNtRkNSeFZaN3F6bUcydDF1bDA2eXpjV3kwNkh4emN3WGtnS1JkM3JhTG5OMmxPNkFCcmctZXpHaDAtQUIxMnhRY1RFcXhoczBfcXhYQmFxbXFRZTRJYmVqeVdUT1k4Tm9YaW9kdUthbFZTR28yaGJ6b1ZQVjU5dm0xa3NqR3B0Zm1ucFpsaWM?oc=5",
-          "source": "Wccftech",
-          "published": "2027-01-01T11:00:09+00:00"
-        },
-        {
-          "company": "AMD",
-          "title": "'Let\u2019s just kill them\u2019: How an Intel engineer helped make AMD\u2019s older Ryzen chips faster on Linux",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXZyYzhYZ0wtY3FwMmM5T2FjQUpNdmFkbDktZVNveUpreXlOMDhTRHp1cXNUcjdla2pIeDdXT0RzZUhieDZHVGJuWFFqdkxSNWNyR241VWpLSC1IWDRXX2JFUWlWcnVsWTZtQklSdGZHeEJ4N3Q4b0VuWldvc0xoNm5WWXUtR3JLMEhPdkdhaTFZY3cxcWZMWUFPakd1YXliN1ZvNWdZbnhja1ZkaTBHeS1KX3ZLQjBfMGJXZWJSVQ?oc=5",
-          "source": "TechRadar",
-          "published": "2027-01-01T02:10:00+00:00"
-        },
-        {
-          "company": "Intel",
-          "title": "Intel Core Ultra 9 4950H \"Nova Lake-H\" Falls Behind Panther Lake in Early Geekbench Run",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjRJWmY5blhPS3FvNU5WYkIzQ09CX01JcUZyOXo3MVNSYkx2a0RBanE4TERva2FUOUZWNl9fZ1k2Z2lpaDV5YkpFUVc5VE96RGFUVFdfWE1LRDgwSmJ6ZDBBM18yYnRTS19HdTNpSk1LVlgtOTN6X1h5Yk9mcmhlTnRkQ0ZwX3AzWVlVNmhHUTVLcUpCVEEzajM0ZGxPN2RmZUc2RU5OMldzWi0wWWpzLXlGQ1dXNjM1a1NXRtIBwgFBVV95cUxPMmNpczBLaHJtRFdVM2pjMk92WWMtSjR5ZkhWVlFPdTlsd041bmJEUDlqbFpwdjFPTGxHNGxBX2EtUEJjOEE2UzVKUWZwb0h0by1BcmQ1ZW1iRFZVQ1M3SVN4aGxIam83SzV1czFoaUZQMElLN0lTbWl5TFRoSGNRUEhoeGk4VEdUWVNKUUprSmRGRzZZa0tRZERKZzBtUVNmZ0V0dEdmdEhOeUZYWW5IMkRpQV9aWHFWNDcyOFJYSWxfQQ?oc=5",
-          "source": "TechPowerUp",
-          "published": "2026-12-31T22:33:28+00:00"
-        },
-        {
-          "company": "AMD",
-          "title": "AMD drivers indicated a choice between Radeon RX 10900 XT at 128 CU and Radeon RX 10700 XT on 64 CU",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNG1TNWpfNnNlMUZpYU9ibVEzT01jaTZIRzQyTWFTNmVhdUFwbUVVUVdpTHRHeFZJQXNNNk5Icy1feUg4aXkyRFFWd1QweS1SM3hCRGdQQjAtSVlFNmZlWE5yMUpIOWFONEdwLTBwVmtOS0xjaVJZRFRJMGRKNWlXMTU2bFc4NjFtNDRxamcwV2haZVpvT0piRFhhY000QlhrWERXZkwwQk9rR1haZFJBNVBkazFVbUJuM1VaMS1Ra0h4bUtQU21MbWxvTQ?oc=5",
-          "source": "GameGPU",
-          "published": "2026-12-31T20:29:29+00:00"
+          "company": "SK Hynix",
+          "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWk4N280NHlva3lkQjFxZHRzR3BCVFU5amN1V2psX1ViZnY0aTRBWXJnd3B0WTlvQ1dLd2lmVDhyWW9ZLW14YlN4a2U5ZUxKaFcxS2Q0QmxXZFJkeHpGVHpLQUxkQWFHSmFFSWNBeHdmbW5UdmdlVUdtWkN1c1VyQjBsSVlmbnlWeVhOb19n?oc=5",
+          "source": "digitimes",
+          "published": "2027-01-01T08:40:02+00:00"
         }
       ]
     },
     {
       "title": "Semiconductor Equipment & Lithography",
-      "analysis": "7 stories in the last 24 hours. Most active: KLA (3), ASML (2), Lam Research.",
+      "analysis": "4 stories in the last 24 hours. Most active: ASML (3), KLA.",
       "stories": [
+        {
+          "company": "ASML",
+          "title": "Intel\u2019s CEO Admitted Cutting-Edge Chips Are \u201cIncreasingly Expensive\u201d Which is Why I Can\u2019t Stop Buying ASML",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2027-01-01T15:35:54+00:00"
+        },
         {
           "company": "KLA",
           "title": "KLA Corp. Is A Fantastic Business That's Also A Time Machine (NASDAQ:KLAC)",
@@ -302,117 +370,21 @@
         },
         {
           "company": "ASML",
+          "title": "ASML gets $7 billion cushion as Congress targets China sales",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Umg1U2VLdlcyZm5ZUzFmMENKbEhyWkN6UGk1NGpzS0ZTTXNtUWlfTG9ZN0tsc2Y3N2w0ODZNTUFpR2NDYnA3VGE2R0tfb2lqejRmMXh4RTFPWHpoNnd6M0VOVm92RHZmMVNoU2Q2UVJPeHBXTnl6UTVJWQ?oc=5",
+          "source": "TheStreet",
+          "published": "2027-01-01T12:07:00+00:00"
+        },
+        {
+          "company": "ASML",
           "title": "Forget ASML? Peking University\u2019s New Electron Lithography Teases 4nm Chips For China At 532 Wafers Per Hour",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGRGVHZKbFltUUI5aE1iTmpYZjBzcllMTE5iVW1taURxWF9ndVNQVnhfa0hUczBHLWFUcXB5cDRueVk4UHNobjQ2YUJobl9pckpmV2VhTHhka05IcFhOT1FkYmZhZ0szSUJnejMwOGJaM3F2NUx4QlVwVUYwN1RpaElyQks4Ti16cm1wb0Rqelh6a3VjUmxSZlN3dURVV2w0SF83WXFudE8tRmJ1czFOODhwcU5pY0VaaFBWa0h4c0IxZ0k5OUHSAcsBQVVfeXFMUHZobTZpNFpRbkxMZU80RHhzQUl4LUpjMk1QX3JGSDNDdmFkc0VVUVoyRVoxanFZaldhUGZ6UWdlZGh0bXBNLUt2ek8xRENwSl9wS0VBZWVaUlREVHA1MU1vZzMyTm5odjM4S2N3WGJ3cDROeS0tTkw2SS1sTmVZdlB6OUNlR2RZdHo1Tl9TRUt0aUpZcGtOMk52Q2VMcXpKT0lTSFh2ZXFuVUhKakQ4ZTFna2FVZTBFQjA4ZVpCVThqZXd3dGZPZWVPVVU?oc=5",
           "source": "Wccftech",
           "published": "2027-01-01T11:34:38+00:00"
-        },
-        {
-          "company": "ASML",
-          "title": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEstbFY2cFd0T3l1V1dpWklKalFLZE1vYkVxSjBCOG1iMm1SSFBodTBFWGZPWExsSWxveGxYeTljdlV6aVpzU1hjZUlQQ1ctSHJGVGZ6elFZTW9jbVliWkc5RlQ3TjlMejVOTExrem9GckZBejdLUklWaFFwaUxYODVnZlZWcXBhVnprZGdheDU4RVdBWG5FeGhxalJhT1hTbnZjZ1drZGIxQlVvNDZSVDFxRXFSMUVxZjdQRDZn?oc=5",
-          "source": "Nasdaq",
-          "published": "2027-01-01T11:11:00+00:00"
-        },
-        {
-          "company": "KLA",
-          "title": "KLA Corp. stock underperforms Thursday when compared to competitors",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLW1fNDFmaU12VW5IVW95MWhIeVBLeWhyYlZBdmF1V0tTaG9lRGx4ckduYXF2WFRXV0VqNG9KekJXQWhVQW4tdFN6aUFZSEpSYnM0WXBIRUlqYm13MzFubDB2T3plcUpaNVZWV3h2TEJOUjhYZHZzTkdRNzhtMVhaZjVoSHhmcjVtRDFVZG81MkxjaTlmSlR2MHhnd29aY1c4X2I3X1JQQVRQT0pHVTYtdnN2cERkeHhhNTdMeDFxN1ZhWG9tOUZ0T2paQ2VSMElHRHNsTFJCb2JvR2x5?oc=5",
-          "source": "MarketWatch",
-          "published": "2026-12-31T21:34:00+00:00"
-        },
-        {
-          "company": "KLA",
-          "title": "KLA veterans\u2019 organization wishes a happy New Year 2027, hopes for comrades\u2019 return from The Hague",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY254UWRfSWpwQzVPQTJUckFNWlRqdTdGVmpLcDNTM1l2b1VsTXprWXMxN2Z0YTBIWXNDcGlTbXN2LTZETG5ZaGE0VXZ2RE42eDdibXdwVEZoQm5BTjVudXIxSFhwSzZNV3UtM2dvbDNZOW5BVTZfemtkSFdnNU9qMlNwT0xOVWFKMzRyQW5NbFA1ZkFH?oc=5",
-          "source": "Nacionale",
-          "published": "2026-12-31T20:57:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Power & Energy",
-      "analysis": "6 stories in the last 24 hours. Most active: Talen Energy (2), Rolls-Royce, Brookfield Renewable.",
-      "stories": [
-        {
-          "company": "Rolls-Royce",
-          "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PUDM2a0R4UWlxSDhYTDFHczg0R3k4dDlvYzI1WC1ITVBybzdqNDd1NEx3ZkkxMlliY1JsWThvLWNxdERXYWtUNlVaSm8xRmZraUktVlIxOF9RWGY5QTI1UU1oQV9SNHc1SlB5TFlEVkZjZnFQZzE4?oc=5",
-          "source": "Simple Flying",
-          "published": "2027-01-01T03:00:00+00:00"
-        },
-        {
-          "company": "Brookfield Renewable",
-          "title": "Brookfield Renewable Partners Inc. (BEP.TO) stock price, news, quote and history",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TRmUwY3dvUHRJU1k5T0ZIVmwtU3E0UGRFRDZHc2NuRGt6N3hfU1ZaM2VYRTE0UHlMcnR0eHA5cEl3UTRpbHJ2RlpNZDE4WlJ3WmREWF9JVHdraTZBZGx4SjIyZDU?oc=5",
-          "source": "Yahoo Finance Australia",
-          "published": "2027-01-01T01:44:01+00:00"
-        },
-        {
-          "company": "Talen Energy",
-          "title": "Talen Energy Corp (GEM) Trade Ideas \u2014 EURONEXT:1TLN",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNcVBxQXNMWVd5OF9YRXhUak9QVDl3OVZJRzAyZk1IVW81bThQM3VvTHRiT2FiXzE3MlE4V3pJTjRsallCMWFVTmxvMnl4MGlISE5XVS1ldXhKUWxfZldXei1JM0dHbVU?oc=5",
-          "source": "TradingView",
-          "published": "2027-01-01T00:44:06+00:00"
-        },
-        {
-          "company": "Bloom Energy",
-          "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lNcmVlODN1aTB5ZTJNM2UzLUtndExxamh5N1hZYXpSejZWU1AxajVVZ0RnOHNVSzkyMzZrOThHTjdjZlZfZmVXN0lRaEdfQ1BjaWZGUW1pVGpTUUx5WEVDUEh3MlJxYmNndEduWFhGZkNtblBYaFlrU2lGOGZMeFI4OVVaUk1Hc3dVVzRQZHdHUk5E?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-31T18:55:02+00:00"
-        },
-        {
-          "company": "Constellation Energy",
-          "title": "Here's Why Constellation Energy Corporation (CEG) is a Strong Momentum Stock",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0RPclU0NTM3VkZpcVRKWDM4NFpzZnJIRXJKMmNKQ2dOUTBOcThZOV9vTE1rb0c0V3d6S3BkNHJScnZnWHB5X21HRUtZalROYVJMS3FZbnc5MFBFQVdtU3FReE1WQkJzR0MwYzU5LWJOM1ViWFlfTTdIaGd4MG9rZ1piWDhlOVZ0aVNKcy1nR1RTWUNqb0hLNlBubmhlcTJmM3c?oc=5",
-          "source": "Nasdaq",
-          "published": "2026-12-31T13:50:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Quantum Computing (Adjacent)",
-      "analysis": "5 stories in the last 24 hours. Most active: D-Wave (2), Google Quantum AI, Quantinuum.",
-      "stories": [
-        {
-          "company": "Google Quantum AI",
-          "title": "Google scientists reverse quantum scrambling, measure magnetic field using 49 qubits",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMUhpal9zbXhrNEFVYmJFaU83NkVLeXM3S0ZIcnBjMEJvZGtpNDg2cWNUTU9heW9CcHcxV3N6U21zUFUxMzJ4b0dySlVFUUdhYUtEREpXOG9UTWRSdzM3YzRIZzdqcGRVcXdGWGp5ZmFOc2EwdGJyTTNHS0VUSzFZc1o3VWZ6ZFhvYU9UV0Q3Yw?oc=5",
-          "source": "Interesting Engineering",
-          "published": "2027-01-01T12:58:00+00:00"
-        },
-        {
-          "company": "Quantinuum",
-          "title": "Quantinuum Tokenized gStocks Price: Live QNTG/USD Rate, Market Cap & QNTG Price Chart",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vVGpPNmREMlM1NnJvdTlyUVNUeC1WU1Y1R2ZuMzBURE05cFBGNDhQRmRrdWdxN1JQTFFnaHU5NFpIYVk1VHJrZ0tmcFdHcUZOZG5MbkVuM3ZMR1VEdXBxLVNyeGVwakJBZFE?oc=5",
-          "source": "CoinCodex",
-          "published": "2027-01-01T09:12:07+00:00"
-        },
-        {
-          "company": "Rigetti Computing",
-          "title": "Rigetti: Why I'm Still Not Buying (NASDAQ:RGTI)",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uck9QczV2WVVzSGRrc1MzOHZTWHI2dzcyQU5KdkJxVkFwYU1tSTRaNk5xZm8wTE9hSU50aFoyWW5nR3Qwci1yNmRKSVlRODh5ekdWc1F1eW9DQ2M0Ulh6NFFETXFfMWtRWThnU3JZNDdPbXBza2s2WU85cnE?oc=5",
-          "source": "Seeking Alpha",
-          "published": "2026-12-31T21:26:09+00:00"
-        },
-        {
-          "company": "D-Wave",
-          "title": "D-Wave Quantum Is Down 5% Today and 68% in 2026 as Quantum Stocks Cool. What Will It Take to Get QBTS Stock Back to $10?",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWpOQzhqTXdkNkJaSGtxWU1KcVRXbjNxa0VTdjVpVmNzYnc2dnNlYlROUXoyTTRibVBXNE9YOUlUT2hmU196TExRTUNSdUo2UWhhQnJTUk1SZ2x0QVFkT2tUenNLWVZVdEV5ckJnTEtlZXJhSWN0cUh4NkRUSldKQ3M0SU5TdTlmX1lVMkdyb0JQMjV6UlhvVVE1TFIxZDJnVmxRd0RrLVJJTk9wVFFTSzdDbk4tdjg0SnJmUndfVVpBa0VHOWE2WEw3OHFaZUlvMDFSQldEN2UySTB2dDVxYS15WTFFZUFENll0aGhTTVQ?oc=5",
-          "source": "24/7 Wall St.",
-          "published": "2026-12-31T16:52:00+00:00"
-        },
-        {
-          "company": "D-Wave",
-          "title": "How Quantum Index Inclusion Will Impact D Wave Quantum Stock Investors",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUl6OFNUSkk5NkZxSVZKZllZTE1CbURGbGhYQTVFUEdTWTdZcmVua0tuRzEzYUhKVXlFbTJESi14TFZnNFIzZXVqdzNmaXBlY09BbkVKbVU3M1Jsc200Y2pNam5zUVU1ZTJ1cGRpRWZJbE05UllmcWFPT0RHRXcxaDNaRzhxc1U2cHlsTDlfd1h6QjZBam5iLV9ydFlTQQ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-31T08:06:47+00:00"
         }
       ]
     }
   ],
-  "date": "2027-01-01T14:01:53.318874+00:00",
-  "item_count": 133
+  "date": "2027-01-02T12:43:22.146230+00:00",
+  "item_count": 85
 }
